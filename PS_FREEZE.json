@@ -1,0 +1,22 @@
+{
+  "stage": "post-study plan freeze (before any post-study model call)",
+  "created": "2026-12-22T12:06:43",
+  "base_v23_freeze": "a65b105409b35a573557cb826609aff656e634548318238ffc7518a03f9f0850",
+  "combined_sha256": "f381343edc6c1bdaa8fd9ad25b6414597d1ee36866e8ffb5cea795ddcb7f9d32",
+  "files": {
+    "anchorcalc_ps/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "anchorcalc_ps/numparse.py": "377546d17ce7d04d18b3b9b260718b83180e2c592769348f8c3ffef33e3a69f5",
+    "anchorcalc_ps/parse_c.py": "c84219254b436f8ae4b4241711142f2139e8936c68735134096ab95d74794d19",
+    "anchorcalc_ps/prompts_ps.py": "6198d50deba86c9608fe8aaae0e6c5dcd09c62e61bd62ae3ca3a8d3a9a0df569",
+    "anchorcalc_ps/derive.py": "6614fc7c110cf81c9e4d4e4ddf3a793ee8004cde48e695d6bdc65b685dda7523",
+    "post_study/run_ps.py": "3684984a0e779a26de6e72d175a1a0a82d6732a32a0597e802dee57da80a62e5",
+    "post_study/ps_run.sh": "2c023ae07d240664d9bcd94f5e20ed5ec5f51cf2e4120e7d0f2f36d36af8e5b9",
+    "post_study/score_ps.py": "c09a0be5022f6323590f2a7a78ff5fdb609e40f2f4f9241ae6cc7297342d3b48",
+    "post_study/medcalc_rescore.py": "83ec6c6258eb06dd5dee9c8351c5369b2a9235899807f72ffcc991327a9aeb4d",
+    "post_study/synthetic_impact.py": "ce1021d3365ef3f6a71ca1c6744a0e78f1a583301557e0a32daa83cd86186c47",
+    "tests_ps/test_c1_correction.py": "dce2112c7680b4ed1901cdf8c287545d7da4b3b8fa4dcb219595086947467eab",
+    "tests_ps/test_d_derivation.py": "3f217caf51a852ac90a1f1695b3dc946a6e8f27f3b2a4e24ccf4482da81ea793",
+    "POST_STUDY_C1.md": "fd3e25c453f26d4b6ada2de15f410075aced4fae4d9155886bcd13cbb356544a",
+    "POST_STUDY_D_SPEC.md": "90e2c7a49abf307e22fceab596e373c507ac8491a4c42f5969b88d6fd200a8fd"
+  }
+}

@@ -1,0 +1,19 @@
+# REVISION R1 — post hoc analysis of archived outputs (Phase A/B)
+split,tag,cases,families,pooled_into_other,timepoint_dependent,variables
+test,ACTIVE_AT,2,2,1,2,hormone_use
+test,ACTIVE_AT+INDEX,36,19,0,32,dvt_signs;hemoptysis;hormone_use;hr;leg_swelling;malignancy;pe_most_likely;spo2
+test,EVER_BEFORE,30,30,0,30,chf;diabetes;hypertension;stroke_tia_te;vascular_disease
+test,INDEX,400,221,0,355,bp;bun;confusion;cough;dvt_signs;hemoptysis;hr;leg_swelling;pe_most_likely;resp_rate;spo2;temp;tender_nodes;tonsillar_exudate
+test,WINDOW,120,60,0,114,bilirubin;cardio;gcs;pf;platelets;renal
+test,none,2172,360,0,0,
+test_hard,ACTIVE_AT,6,6,1,6,hormone_use;malignancy
+test_hard,ACTIVE_AT+INDEX,36,21,0,33,dvt_signs;hemoptysis;hormone_use;hr;leg_swelling;malignancy;pe_most_likely;spo2
+test_hard,EVER_BEFORE,32,32,0,32,chf;diabetes;hypertension;stroke_tia_te;vascular_disease
+test_hard,INDEX,407,219,0,353,bp;bun;confusion;cough;dvt_signs;hemoptysis;hr;leg_swelling;pe_most_likely;resp_rate;spo2;temp;tender_nodes;tonsillar_exudate
+test_hard,WINDOW,120,60,0,118,bilirubin;cardio;gcs;pf;platelets;renal
+test_hard,none,2159,360,0,0,
+test_stress,ACTIVE_AT,1,1,1,1,malignancy
+test_stress,ACTIVE_AT+INDEX,17,9,1,16,dvt_signs;hemoptysis;hormone_use;hr;leg_swelling;malignancy;pe_most_likely;spo2
+test_stress,INDEX,142,71,0,134,bp;bun;confusion;cough;dvt_signs;hemoptysis;hr;leg_swelling;pe_most_likely;resp_rate;spo2;temp;tender_nodes;tonsillar_exudate
+test_stress,WINDOW,40,20,0,40,bilirubin;cardio;gcs;pf;platelets;renal
+test_stress,none,580,100,0,0,

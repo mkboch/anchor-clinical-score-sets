@@ -1,0 +1,152 @@
+# REVISION R1 — new runs under revision freeze e6d862308e1d97c747a0064328f55086c3ffb27f10140e2e3d2d547018efbfb8 (Phase C)
+split,config,level,route,n,truncated,truncation_rate,invalid,invalid_rate
+test,gemma-4-31b,raw output,direct_fs,2760,0,0.0,0,0.0
+test,gemma-4-31b,raw output,direct_sc s0,2760,15,0.005434782608695652,0,0.0
+test,gemma-4-31b,raw output,direct_sc s1,2760,10,0.0036231884057971015,0,0.0
+test,gemma-4-31b,raw output,direct_sc s2,2760,13,0.004710144927536232,0,0.0
+test,gemma-4-31b,raw output,direct_sc s3,2760,11,0.003985507246376811,0,0.0
+test,gemma-4-31b,raw output,direct_sc s4,2760,16,0.005797101449275362,0,0.0
+test,gemma-4-31b,raw output,direct_sc pooled,13800,65,0.004710144927536232,0,0.0
+test,gemma-4-31b,aggregated method,B0-FS,2760,,,0,0.0
+test,gemma-4-31b,aggregated method,B0-SC-union,2760,,,0,0.0
+test,gemma-4-31b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test,gpt-oss-120b,raw output,direct_fs,2760,0,0.0,0,0.0
+test,gpt-oss-120b,raw output,direct_sc s0,2760,0,0.0,0,0.0
+test,gpt-oss-120b,raw output,direct_sc s1,2760,0,0.0,0,0.0
+test,gpt-oss-120b,raw output,direct_sc s2,2760,0,0.0,0,0.0
+test,gpt-oss-120b,raw output,direct_sc s3,2760,0,0.0,0,0.0
+test,gpt-oss-120b,raw output,direct_sc s4,2760,0,0.0,0,0.0
+test,gpt-oss-120b,raw output,direct_sc pooled,13800,0,0.0,0,0.0
+test,gpt-oss-120b,aggregated method,B0-FS,2760,,,0,0.0
+test,gpt-oss-120b,aggregated method,B0-SC-union,2760,,,0,0.0
+test,gpt-oss-120b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test,muse-glimmer-1.5-30b,raw output,direct_fs,2760,0,0.0,0,0.0
+test,muse-glimmer-1.5-30b,raw output,direct_sc s0,2760,0,0.0,0,0.0
+test,muse-glimmer-1.5-30b,raw output,direct_sc s1,2760,0,0.0,0,0.0
+test,muse-glimmer-1.5-30b,raw output,direct_sc s2,2760,0,0.0,0,0.0
+test,muse-glimmer-1.5-30b,raw output,direct_sc s3,2760,0,0.0,0,0.0
+test,muse-glimmer-1.5-30b,raw output,direct_sc s4,2760,0,0.0,0,0.0
+test,muse-glimmer-1.5-30b,raw output,direct_sc pooled,13800,0,0.0,0,0.0
+test,muse-glimmer-1.5-30b,aggregated method,B0-FS,2760,,,0,0.0
+test,muse-glimmer-1.5-30b,aggregated method,B0-SC-union,2760,,,0,0.0
+test,muse-glimmer-1.5-30b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test,qwen4-35b-a3b,raw output,direct_fs,2760,4,0.0014492753623188406,4,0.0014492753623188406
+test,qwen4-35b-a3b,raw output,direct_sc s0,2760,0,0.0,0,0.0
+test,qwen4-35b-a3b,raw output,direct_sc s1,2760,0,0.0,0,0.0
+test,qwen4-35b-a3b,raw output,direct_sc s2,2760,0,0.0,0,0.0
+test,qwen4-35b-a3b,raw output,direct_sc s3,2760,0,0.0,0,0.0
+test,qwen4-35b-a3b,raw output,direct_sc s4,2760,0,0.0,0,0.0
+test,qwen4-35b-a3b,raw output,direct_sc pooled,13800,0,0.0,0,0.0
+test,qwen4-35b-a3b,aggregated method,B0-FS,2760,,,4,0.0014492753623188406
+test,qwen4-35b-a3b,aggregated method,B0-SC-union,2760,,,0,0.0
+test,qwen4-35b-a3b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test,qwen4-35b-a3b-none,raw output,direct_fs,2760,0,0.0,1,0.00036231884057971015
+test,qwen4-35b-a3b-none,raw output,direct_sc s0,2760,0,0.0,1,0.00036231884057971015
+test,qwen4-35b-a3b-none,raw output,direct_sc s1,2760,0,0.0,2,0.0007246376811594203
+test,qwen4-35b-a3b-none,raw output,direct_sc s2,2760,0,0.0,4,0.0014492753623188406
+test,qwen4-35b-a3b-none,raw output,direct_sc s3,2760,0,0.0,6,0.002173913043478261
+test,qwen4-35b-a3b-none,raw output,direct_sc s4,2760,0,0.0,3,0.0010869565217391304
+test,qwen4-35b-a3b-none,raw output,direct_sc pooled,13800,0,0.0,16,0.0011594202898550724
+test,qwen4-35b-a3b-none,aggregated method,B0-FS,2760,,,1,0.00036231884057971015
+test,qwen4-35b-a3b-none,aggregated method,B0-SC-union,2760,,,0,0.0
+test,qwen4-35b-a3b-none,aggregated method,B0-SC-majority,2760,,,0,0.0
+test_hard,gemma-4-31b,raw output,direct_fs,2760,0,0.0,0,0.0
+test_hard,gemma-4-31b,raw output,direct_sc s0,2760,16,0.005797101449275362,0,0.0
+test_hard,gemma-4-31b,raw output,direct_sc s1,2760,9,0.003260869565217391,0,0.0
+test_hard,gemma-4-31b,raw output,direct_sc s2,2760,18,0.006521739130434782,0,0.0
+test_hard,gemma-4-31b,raw output,direct_sc s3,2760,18,0.006521739130434782,0,0.0
+test_hard,gemma-4-31b,raw output,direct_sc s4,2760,20,0.007246376811594203,0,0.0
+test_hard,gemma-4-31b,raw output,direct_sc pooled,13800,81,0.005869565217391304,0,0.0
+test_hard,gemma-4-31b,aggregated method,B0-FS,2760,,,0,0.0
+test_hard,gemma-4-31b,aggregated method,B0-SC-union,2760,,,0,0.0
+test_hard,gemma-4-31b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test_hard,gpt-oss-120b,raw output,direct_fs,2760,0,0.0,0,0.0
+test_hard,gpt-oss-120b,raw output,direct_sc s0,2760,0,0.0,0,0.0
+test_hard,gpt-oss-120b,raw output,direct_sc s1,2760,0,0.0,0,0.0
+test_hard,gpt-oss-120b,raw output,direct_sc s2,2760,0,0.0,0,0.0
+test_hard,gpt-oss-120b,raw output,direct_sc s3,2760,0,0.0,0,0.0
+test_hard,gpt-oss-120b,raw output,direct_sc s4,2760,0,0.0,0,0.0
+test_hard,gpt-oss-120b,raw output,direct_sc pooled,13800,0,0.0,0,0.0
+test_hard,gpt-oss-120b,aggregated method,B0-FS,2760,,,0,0.0
+test_hard,gpt-oss-120b,aggregated method,B0-SC-union,2760,,,0,0.0
+test_hard,gpt-oss-120b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test_hard,muse-glimmer-1.5-30b,raw output,direct_fs,2760,0,0.0,0,0.0
+test_hard,muse-glimmer-1.5-30b,raw output,direct_sc s0,2760,0,0.0,0,0.0
+test_hard,muse-glimmer-1.5-30b,raw output,direct_sc s1,2760,0,0.0,0,0.0
+test_hard,muse-glimmer-1.5-30b,raw output,direct_sc s2,2760,0,0.0,0,0.0
+test_hard,muse-glimmer-1.5-30b,raw output,direct_sc s3,2760,0,0.0,0,0.0
+test_hard,muse-glimmer-1.5-30b,raw output,direct_sc s4,2760,0,0.0,0,0.0
+test_hard,muse-glimmer-1.5-30b,raw output,direct_sc pooled,13800,0,0.0,0,0.0
+test_hard,muse-glimmer-1.5-30b,aggregated method,B0-FS,2760,,,0,0.0
+test_hard,muse-glimmer-1.5-30b,aggregated method,B0-SC-union,2760,,,0,0.0
+test_hard,muse-glimmer-1.5-30b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test_hard,qwen4-35b-a3b,raw output,direct_fs,2760,34,0.012318840579710146,30,0.010869565217391304
+test_hard,qwen4-35b-a3b,raw output,direct_sc s0,2760,3,0.0010869565217391304,1,0.00036231884057971015
+test_hard,qwen4-35b-a3b,raw output,direct_sc s1,2760,2,0.0007246376811594203,0,0.0
+test_hard,qwen4-35b-a3b,raw output,direct_sc s2,2760,4,0.0014492753623188406,2,0.0007246376811594203
+test_hard,qwen4-35b-a3b,raw output,direct_sc s3,2760,7,0.002536231884057971,2,0.0007246376811594203
+test_hard,qwen4-35b-a3b,raw output,direct_sc s4,2760,5,0.0018115942028985507,1,0.00036231884057971015
+test_hard,qwen4-35b-a3b,raw output,direct_sc pooled,13800,21,0.0015217391304347826,6,0.0004347826086956522
+test_hard,qwen4-35b-a3b,aggregated method,B0-FS,2760,,,30,0.010869565217391304
+test_hard,qwen4-35b-a3b,aggregated method,B0-SC-union,2760,,,0,0.0
+test_hard,qwen4-35b-a3b,aggregated method,B0-SC-majority,2760,,,0,0.0
+test_hard,qwen4-35b-a3b-none,raw output,direct_fs,2760,0,0.0,0,0.0
+test_hard,qwen4-35b-a3b-none,raw output,direct_sc s0,2760,0,0.0,2,0.0007246376811594203
+test_hard,qwen4-35b-a3b-none,raw output,direct_sc s1,2760,0,0.0,1,0.00036231884057971015
+test_hard,qwen4-35b-a3b-none,raw output,direct_sc s2,2760,0,0.0,0,0.0
+test_hard,qwen4-35b-a3b-none,raw output,direct_sc s3,2760,0,0.0,0,0.0
+test_hard,qwen4-35b-a3b-none,raw output,direct_sc s4,2760,0,0.0,2,0.0007246376811594203
+test_hard,qwen4-35b-a3b-none,raw output,direct_sc pooled,13800,0,0.0,5,0.00036231884057971015
+test_hard,qwen4-35b-a3b-none,aggregated method,B0-FS,2760,,,0,0.0
+test_hard,qwen4-35b-a3b-none,aggregated method,B0-SC-union,2760,,,0,0.0
+test_hard,qwen4-35b-a3b-none,aggregated method,B0-SC-majority,2760,,,0,0.0
+test_stress,gemma-4-31b,raw output,direct_fs,780,0,0.0,0,0.0
+test_stress,gemma-4-31b,raw output,direct_sc s0,780,4,0.005128205128205128,0,0.0
+test_stress,gemma-4-31b,raw output,direct_sc s1,780,4,0.005128205128205128,0,0.0
+test_stress,gemma-4-31b,raw output,direct_sc s2,780,4,0.005128205128205128,0,0.0
+test_stress,gemma-4-31b,raw output,direct_sc s3,780,4,0.005128205128205128,0,0.0
+test_stress,gemma-4-31b,raw output,direct_sc s4,780,5,0.00641025641025641,0,0.0
+test_stress,gemma-4-31b,raw output,direct_sc pooled,3900,21,0.005384615384615384,0,0.0
+test_stress,gemma-4-31b,aggregated method,B0-FS,780,,,0,0.0
+test_stress,gemma-4-31b,aggregated method,B0-SC-union,780,,,0,0.0
+test_stress,gemma-4-31b,aggregated method,B0-SC-majority,780,,,0,0.0
+test_stress,gpt-oss-120b,raw output,direct_fs,780,0,0.0,0,0.0
+test_stress,gpt-oss-120b,raw output,direct_sc s0,780,0,0.0,0,0.0
+test_stress,gpt-oss-120b,raw output,direct_sc s1,780,0,0.0,0,0.0
+test_stress,gpt-oss-120b,raw output,direct_sc s2,780,0,0.0,0,0.0
+test_stress,gpt-oss-120b,raw output,direct_sc s3,780,0,0.0,0,0.0
+test_stress,gpt-oss-120b,raw output,direct_sc s4,780,0,0.0,0,0.0
+test_stress,gpt-oss-120b,raw output,direct_sc pooled,3900,0,0.0,0,0.0
+test_stress,gpt-oss-120b,aggregated method,B0-FS,780,,,0,0.0
+test_stress,gpt-oss-120b,aggregated method,B0-SC-union,780,,,0,0.0
+test_stress,gpt-oss-120b,aggregated method,B0-SC-majority,780,,,0,0.0
+test_stress,muse-glimmer-1.5-30b,raw output,direct_fs,780,0,0.0,0,0.0
+test_stress,muse-glimmer-1.5-30b,raw output,direct_sc s0,780,0,0.0,0,0.0
+test_stress,muse-glimmer-1.5-30b,raw output,direct_sc s1,780,0,0.0,0,0.0
+test_stress,muse-glimmer-1.5-30b,raw output,direct_sc s2,780,0,0.0,0,0.0
+test_stress,muse-glimmer-1.5-30b,raw output,direct_sc s3,780,0,0.0,0,0.0
+test_stress,muse-glimmer-1.5-30b,raw output,direct_sc s4,780,0,0.0,0,0.0
+test_stress,muse-glimmer-1.5-30b,raw output,direct_sc pooled,3900,0,0.0,0,0.0
+test_stress,muse-glimmer-1.5-30b,aggregated method,B0-FS,780,,,0,0.0
+test_stress,muse-glimmer-1.5-30b,aggregated method,B0-SC-union,780,,,0,0.0
+test_stress,muse-glimmer-1.5-30b,aggregated method,B0-SC-majority,780,,,0,0.0
+test_stress,qwen4-35b-a3b,raw output,direct_fs,780,3,0.0038461538461538464,2,0.002564102564102564
+test_stress,qwen4-35b-a3b,raw output,direct_sc s0,780,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b,raw output,direct_sc s1,780,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b,raw output,direct_sc s2,780,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b,raw output,direct_sc s3,780,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b,raw output,direct_sc s4,780,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b,raw output,direct_sc pooled,3900,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b,aggregated method,B0-FS,780,,,2,0.002564102564102564
+test_stress,qwen4-35b-a3b,aggregated method,B0-SC-union,780,,,0,0.0
+test_stress,qwen4-35b-a3b,aggregated method,B0-SC-majority,780,,,0,0.0
+test_stress,qwen4-35b-a3b-none,raw output,direct_fs,780,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b-none,raw output,direct_sc s0,780,0,0.0,0,0.0
+test_stress,qwen4-35b-a3b-none,raw output,direct_sc s1,780,0,0.0,1,0.001282051282051282
+test_stress,qwen4-35b-a3b-none,raw output,direct_sc s2,780,0,0.0,1,0.001282051282051282
+test_stress,qwen4-35b-a3b-none,raw output,direct_sc s3,780,0,0.0,1,0.001282051282051282
+test_stress,qwen4-35b-a3b-none,raw output,direct_sc s4,780,0,0.0,1,0.001282051282051282
+test_stress,qwen4-35b-a3b-none,raw output,direct_sc pooled,3900,0,0.0,4,0.0010256410256410256
+test_stress,qwen4-35b-a3b-none,aggregated method,B0-FS,780,,,0,0.0
+test_stress,qwen4-35b-a3b-none,aggregated method,B0-SC-union,780,,,0,0.0
+test_stress,qwen4-35b-a3b-none,aggregated method,B0-SC-majority,780,,,0,0.0

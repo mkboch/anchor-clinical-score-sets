@@ -1,0 +1,7 @@
+# REVISION R1 Round 2 — post hoc analysis of archived outputs (descriptive)
+split,class,cases
+test,b diagnosis at an assessment,215
+test_hard,b diagnosis at an assessment,233
+test_stress,b diagnosis at an assessment,65
+test,S37 event-time-within-tolerance observations,210
+test,S37 distinct cases among those observations,125

@@ -1,0 +1,76 @@
+# REVISION R1 Round 2 — post hoc analysis of archived outputs (descriptive)
+config,profile,anchor_output,b0c,count
+gemma-4-31b,registry,exact singleton,B0-C correct,65
+gemma-4-31b,registry,exact singleton,B0-C incorrect,4
+gemma-4-31b,registry,invalid/abstained,B0-C correct,5
+gemma-4-31b,registry,multiple excl. label,B0-C correct,1
+gemma-4-31b,registry,multiple incl. label,B0-C correct,3
+gemma-4-31b,registry,multiple incl. label,B0-C incorrect,1
+gemma-4-31b,registry,wrong singleton,B0-C correct,26
+gemma-4-31b,registry,wrong singleton,B0-C incorrect,15
+gemma-4-31b,MedCalc,exact singleton,B0-C correct,72
+gemma-4-31b,MedCalc,exact singleton,B0-C incorrect,5
+gemma-4-31b,MedCalc,invalid/abstained,B0-C correct,4
+gemma-4-31b,MedCalc,invalid/abstained,B0-C incorrect,1
+gemma-4-31b,MedCalc,multiple incl. label,B0-C correct,4
+gemma-4-31b,MedCalc,multiple incl. label,B0-C incorrect,1
+gemma-4-31b,MedCalc,wrong singleton,B0-C correct,19
+gemma-4-31b,MedCalc,wrong singleton,B0-C incorrect,14
+gpt-oss-120b,registry,exact singleton,B0-C correct,65
+gpt-oss-120b,registry,exact singleton,B0-C incorrect,2
+gpt-oss-120b,registry,multiple incl. label,B0-C correct,3
+gpt-oss-120b,registry,multiple incl. label,B0-C incorrect,1
+gpt-oss-120b,registry,wrong singleton,B0-C correct,31
+gpt-oss-120b,registry,wrong singleton,B0-C incorrect,18
+gpt-oss-120b,MedCalc,exact singleton,B0-C correct,67
+gpt-oss-120b,MedCalc,exact singleton,B0-C incorrect,2
+gpt-oss-120b,MedCalc,multiple incl. label,B0-C correct,3
+gpt-oss-120b,MedCalc,multiple incl. label,B0-C incorrect,1
+gpt-oss-120b,MedCalc,wrong singleton,B0-C correct,36
+gpt-oss-120b,MedCalc,wrong singleton,B0-C incorrect,11
+muse-glimmer-1.5-30b,registry,exact singleton,B0-C correct,61
+muse-glimmer-1.5-30b,registry,exact singleton,B0-C incorrect,4
+muse-glimmer-1.5-30b,registry,multiple excl. label,B0-C correct,1
+muse-glimmer-1.5-30b,registry,multiple excl. label,B0-C incorrect,1
+muse-glimmer-1.5-30b,registry,multiple incl. label,B0-C correct,5
+muse-glimmer-1.5-30b,registry,multiple incl. label,B0-C incorrect,1
+muse-glimmer-1.5-30b,registry,wrong singleton,B0-C correct,34
+muse-glimmer-1.5-30b,registry,wrong singleton,B0-C incorrect,13
+muse-glimmer-1.5-30b,MedCalc,exact singleton,B0-C correct,65
+muse-glimmer-1.5-30b,MedCalc,exact singleton,B0-C incorrect,5
+muse-glimmer-1.5-30b,MedCalc,multiple excl. label,B0-C correct,1
+muse-glimmer-1.5-30b,MedCalc,multiple excl. label,B0-C incorrect,1
+muse-glimmer-1.5-30b,MedCalc,multiple incl. label,B0-C correct,5
+muse-glimmer-1.5-30b,MedCalc,multiple incl. label,B0-C incorrect,1
+muse-glimmer-1.5-30b,MedCalc,wrong singleton,B0-C correct,39
+muse-glimmer-1.5-30b,MedCalc,wrong singleton,B0-C incorrect,3
+qwen4-35b-a3b,registry,exact singleton,B0-C correct,62
+qwen4-35b-a3b,registry,exact singleton,B0-C incorrect,2
+qwen4-35b-a3b,registry,multiple excl. label,B0-C correct,1
+qwen4-35b-a3b,registry,multiple incl. label,B0-C correct,11
+qwen4-35b-a3b,registry,multiple incl. label,B0-C incorrect,2
+qwen4-35b-a3b,registry,wrong singleton,B0-C correct,28
+qwen4-35b-a3b,registry,wrong singleton,B0-C incorrect,14
+qwen4-35b-a3b,MedCalc,exact singleton,B0-C correct,68
+qwen4-35b-a3b,MedCalc,exact singleton,B0-C incorrect,1
+qwen4-35b-a3b,MedCalc,multiple excl. label,B0-C correct,1
+qwen4-35b-a3b,MedCalc,multiple incl. label,B0-C correct,11
+qwen4-35b-a3b,MedCalc,multiple incl. label,B0-C incorrect,2
+qwen4-35b-a3b,MedCalc,wrong singleton,B0-C correct,30
+qwen4-35b-a3b,MedCalc,wrong singleton,B0-C incorrect,7
+qwen4-35b-a3b-none,registry,exact singleton,B0-C correct,61
+qwen4-35b-a3b-none,registry,exact singleton,B0-C incorrect,7
+qwen4-35b-a3b-none,registry,invalid/abstained,B0-C correct,1
+qwen4-35b-a3b-none,registry,multiple excl. label,B0-C correct,3
+qwen4-35b-a3b-none,registry,multiple incl. label,B0-C correct,6
+qwen4-35b-a3b-none,registry,multiple incl. label,B0-C incorrect,1
+qwen4-35b-a3b-none,registry,wrong singleton,B0-C correct,26
+qwen4-35b-a3b-none,registry,wrong singleton,B0-C incorrect,15
+qwen4-35b-a3b-none,MedCalc,exact singleton,B0-C correct,65
+qwen4-35b-a3b-none,MedCalc,exact singleton,B0-C incorrect,8
+qwen4-35b-a3b-none,MedCalc,invalid/abstained,B0-C correct,1
+qwen4-35b-a3b-none,MedCalc,multiple excl. label,B0-C correct,2
+qwen4-35b-a3b-none,MedCalc,multiple incl. label,B0-C correct,5
+qwen4-35b-a3b-none,MedCalc,multiple incl. label,B0-C incorrect,1
+qwen4-35b-a3b-none,MedCalc,wrong singleton,B0-C correct,25
+qwen4-35b-a3b-none,MedCalc,wrong singleton,B0-C incorrect,13

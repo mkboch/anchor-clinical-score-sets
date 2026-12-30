@@ -1,0 +1,319 @@
+# REVISION R1 — post hoc analysis of archived outputs (Phase A/B)
+decision,hypothesis,config,split,class,holm_family,verdict_archived,p_raw,p_holm
+H1a gemma-4-31b test,H1a,gemma-4-31b,test,co-primary,"H1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H1a gpt-oss-120b test,H1a,gpt-oss-120b,test,co-primary,"H1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H1a muse-glimmer-1.5-30b test,H1a,muse-glimmer-1.5-30b,test,co-primary,"H1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H1a qwen4-35b-a3b test,H1a,qwen4-35b-a3b,test,co-primary,"H1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H1a qwen4-35b-a3b-none test,H1a,qwen4-35b-a3b-none,test,co-primary,"H1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H1b gemma-4-31b test,H1b,gemma-4-31b,test,prespecified secondary,"H1b × 5 configurations, test",supported,0.0078125,0.0390625
+H1b gpt-oss-120b test,H1b,gpt-oss-120b,test,prespecified secondary,"H1b × 5 configurations, test",not supported,0.03125,0.125
+H1b muse-glimmer-1.5-30b test,H1b,muse-glimmer-1.5-30b,test,prespecified secondary,"H1b × 5 configurations, test",not supported (0 discordant families),1.0,1.0
+H1b qwen4-35b-a3b test,H1b,qwen4-35b-a3b,test,prespecified secondary,"H1b × 5 configurations, test",not supported (4 discordant families),0.625,1.0
+H1b qwen4-35b-a3b-none test,H1b,qwen4-35b-a3b-none,test,prespecified secondary,"H1b × 5 configurations, test",not supported,0.03515625,0.125
+H2 gemma-4-31b test,H2,gemma-4-31b,test,co-primary,"H2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2 gpt-oss-120b test,H2,gpt-oss-120b,test,co-primary,"H2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2 muse-glimmer-1.5-30b test,H2,muse-glimmer-1.5-30b,test,co-primary,"H2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2 qwen4-35b-a3b test,H2,qwen4-35b-a3b,test,co-primary,"H2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2 qwen4-35b-a3b-none test,H2,qwen4-35b-a3b-none,test,co-primary,"H2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2b gemma-4-31b test,H2b,gemma-4-31b,test,prespecified secondary,"H2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2b gpt-oss-120b test,H2b,gpt-oss-120b,test,prespecified secondary,"H2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2b muse-glimmer-1.5-30b test,H2b,muse-glimmer-1.5-30b,test,prespecified secondary,"H2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2b qwen4-35b-a3b test,H2b,qwen4-35b-a3b,test,prespecified secondary,"H2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H2b qwen4-35b-a3b-none test,H2b,qwen4-35b-a3b-none,test,prespecified secondary,"H2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H3 gemma-4-31b test,H3,gemma-4-31b,test,prespecified secondary,none (non-inferiority),not shown,0.3437656234376562,
+H3 gpt-oss-120b test,H3,gpt-oss-120b,test,prespecified secondary,none (non-inferiority),not shown,0.8619138086191381,
+H3 muse-glimmer-1.5-30b test,H3,muse-glimmer-1.5-30b,test,prespecified secondary,none (non-inferiority),not shown,0.0932906709329067,
+H3 qwen4-35b-a3b test,H3,qwen4-35b-a3b,test,prespecified secondary,none (non-inferiority),not shown,0.4163583641635836,
+H3 qwen4-35b-a3b-none test,H3,qwen4-35b-a3b-none,test,prespecified secondary,none (non-inferiority),not shown,0.20137986201379862,
+H5-exact gemma-4-31b test,H5-exact,gemma-4-31b,test,prespecified secondary,"H5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-exact gpt-oss-120b test,H5-exact,gpt-oss-120b,test,prespecified secondary,"H5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-exact muse-glimmer-1.5-30b test,H5-exact,muse-glimmer-1.5-30b,test,prespecified secondary,"H5-exact × 5 configurations, test",supported,0.00029997000299970003,0.0004999500049995
+H5-exact qwen4-35b-a3b test,H5-exact,qwen4-35b-a3b,test,prespecified secondary,"H5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-exact qwen4-35b-a3b-none test,H5-exact,qwen4-35b-a3b-none,test,prespecified secondary,"H5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet gemma-4-31b test,H5-falsedet,gemma-4-31b,test,prespecified secondary,"H5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet gpt-oss-120b test,H5-falsedet,gpt-oss-120b,test,prespecified secondary,"H5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet muse-glimmer-1.5-30b test,H5-falsedet,muse-glimmer-1.5-30b,test,prespecified secondary,"H5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet qwen4-35b-a3b test,H5-falsedet,qwen4-35b-a3b,test,prespecified secondary,"H5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet qwen4-35b-a3b-none test,H5-falsedet,qwen4-35b-a3b-none,test,prespecified secondary,"H5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S1a gemma-4-31b test,S1a,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S1a gpt-oss-120b test,S1a,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S1a muse-glimmer-1.5-30b test,S1a,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S1a qwen4-35b-a3b test,S1a,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S1a qwen4-35b-a3b-none test,S1a,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S1a × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S1b gemma-4-31b test,S1b,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S1b × 5 configurations, test",supported,0.0078125,0.0390625
+S1b gpt-oss-120b test,S1b,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S1b × 5 configurations, test",not supported,0.03125,0.125
+S1b muse-glimmer-1.5-30b test,S1b,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S1b × 5 configurations, test",not supported (0 discordant families),1.0,1.0
+S1b qwen4-35b-a3b test,S1b,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S1b × 5 configurations, test",not supported (4 discordant families),0.625,1.0
+S1b qwen4-35b-a3b-none test,S1b,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S1b × 5 configurations, test",not supported,0.03515625,0.125
+S2 gemma-4-31b test,S2,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2 gpt-oss-120b test,S2,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2 muse-glimmer-1.5-30b test,S2,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2 qwen4-35b-a3b test,S2,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2 qwen4-35b-a3b-none test,S2,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S2 × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2b gemma-4-31b test,S2b,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2b gpt-oss-120b test,S2b,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2b muse-glimmer-1.5-30b test,S2b,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2b qwen4-35b-a3b test,S2b,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S2b qwen4-35b-a3b-none test,S2b,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S2b × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact gemma-4-31b test,S5-exact,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact gpt-oss-120b test,S5-exact,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact muse-glimmer-1.5-30b test,S5-exact,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S5-exact × 5 configurations, test",supported,0.00029997000299970003,0.0004999500049995
+S5-exact qwen4-35b-a3b test,S5-exact,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact qwen4-35b-a3b-none test,S5-exact,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S5-exact × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet gemma-4-31b test,S5-falsedet,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet gpt-oss-120b test,S5-falsedet,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet muse-glimmer-1.5-30b test,S5-falsedet,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet qwen4-35b-a3b test,S5-falsedet,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet qwen4-35b-a3b-none test,S5-falsedet,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S5-falsedet × 5 configurations, test",supported,9.999000099990002e-05,0.0004999500049995
+S0-exact gemma-4-31b test,S0-exact,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S0-exact × 5 configurations, test",descriptive,1.0,1.0
+S0-exact gpt-oss-120b test,S0-exact,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S0-exact × 5 configurations, test",descriptive,1.0,1.0
+S0-exact muse-glimmer-1.5-30b test,S0-exact,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S0-exact × 5 configurations, test",descriptive,1.0,1.0
+S0-exact qwen4-35b-a3b test,S0-exact,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S0-exact × 5 configurations, test",descriptive,0.49095090490950904,1.0
+S0-exact qwen4-35b-a3b-none test,S0-exact,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S0-exact × 5 configurations, test",descriptive,0.00019998000199980003,0.000999900009999
+S0-falsedet gemma-4-31b test,S0-falsedet,gemma-4-31b,test,prespecified secondary (hardened ANCHOR-H),"S0-falsedet × 5 configurations, test",descriptive,0.00048828125,0.00146484375
+S0-falsedet gpt-oss-120b test,S0-falsedet,gpt-oss-120b,test,prespecified secondary (hardened ANCHOR-H),"S0-falsedet × 5 configurations, test",descriptive,0.0625,0.125
+S0-falsedet muse-glimmer-1.5-30b test,S0-falsedet,muse-glimmer-1.5-30b,test,prespecified secondary (hardened ANCHOR-H),"S0-falsedet × 5 configurations, test",descriptive,1.0,1.0
+S0-falsedet qwen4-35b-a3b test,S0-falsedet,qwen4-35b-a3b,test,prespecified secondary (hardened ANCHOR-H),"S0-falsedet × 5 configurations, test",descriptive,3.0517578125e-05,0.000152587890625
+S0-falsedet qwen4-35b-a3b-none test,S0-falsedet,qwen4-35b-a3b-none,test,prespecified secondary (hardened ANCHOR-H),"S0-falsedet × 5 configurations, test",descriptive,3.0517578125e-05,0.000152587890625
+H1a gemma-4-31b test_hard,H1a,gemma-4-31b,test_hard,secondary replication (hard),"H1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H1a gpt-oss-120b test_hard,H1a,gpt-oss-120b,test_hard,secondary replication (hard),"H1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H1a muse-glimmer-1.5-30b test_hard,H1a,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"H1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H1a qwen4-35b-a3b test_hard,H1a,qwen4-35b-a3b,test_hard,secondary replication (hard),"H1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H1a qwen4-35b-a3b-none test_hard,H1a,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"H1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H1b gemma-4-31b test_hard,H1b,gemma-4-31b,test_hard,secondary replication (hard),"H1b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H1b gpt-oss-120b test_hard,H1b,gpt-oss-120b,test_hard,secondary replication (hard),"H1b × 5 configurations, test_hard",supported,0.00039996000399960006,0.0011998800119988001
+H1b muse-glimmer-1.5-30b test_hard,H1b,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"H1b × 5 configurations, test_hard",supported,0.015625,0.03125
+H1b qwen4-35b-a3b test_hard,H1b,qwen4-35b-a3b,test_hard,secondary replication (hard),"H1b × 5 configurations, test_hard",not supported,1.0,1.0
+H1b qwen4-35b-a3b-none test_hard,H1b,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"H1b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2 gemma-4-31b test_hard,H2,gemma-4-31b,test_hard,secondary replication (hard),"H2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2 gpt-oss-120b test_hard,H2,gpt-oss-120b,test_hard,secondary replication (hard),"H2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2 muse-glimmer-1.5-30b test_hard,H2,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"H2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2 qwen4-35b-a3b test_hard,H2,qwen4-35b-a3b,test_hard,secondary replication (hard),"H2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2 qwen4-35b-a3b-none test_hard,H2,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"H2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2b gemma-4-31b test_hard,H2b,gemma-4-31b,test_hard,secondary replication (hard),"H2b × 5 configurations, test_hard",supported,0.00019998000199980003,0.0004999500049995
+H2b gpt-oss-120b test_hard,H2b,gpt-oss-120b,test_hard,secondary replication (hard),"H2b × 5 configurations, test_hard",not supported,0.5378462153784621,0.5378462153784621
+H2b muse-glimmer-1.5-30b test_hard,H2b,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"H2b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2b qwen4-35b-a3b test_hard,H2b,qwen4-35b-a3b,test_hard,secondary replication (hard),"H2b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H2b qwen4-35b-a3b-none test_hard,H2b,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"H2b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H3 gemma-4-31b test_hard,H3,gemma-4-31b,test_hard,secondary replication (hard),none (non-inferiority),non-inferior,9.999000099990002e-05,
+H3 gpt-oss-120b test_hard,H3,gpt-oss-120b,test_hard,secondary replication (hard),none (non-inferiority),not shown,0.8025197480251974,
+H3 muse-glimmer-1.5-30b test_hard,H3,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),none (non-inferiority),not shown,0.7237276272372762,
+H3 qwen4-35b-a3b test_hard,H3,qwen4-35b-a3b,test_hard,secondary replication (hard),none (non-inferiority),non-inferior,0.44755524447555245,
+H3 qwen4-35b-a3b-none test_hard,H3,qwen4-35b-a3b-none,test_hard,secondary replication (hard),none (non-inferiority),not shown,0.00019998000199980003,
+H5-exact gemma-4-31b test_hard,H5-exact,gemma-4-31b,test_hard,secondary replication (hard),"H5-exact × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H5-exact gpt-oss-120b test_hard,H5-exact,gpt-oss-120b,test_hard,secondary replication (hard),"H5-exact × 5 configurations, test_hard",supported,0.00029997000299970003,0.0005999400059994001
+H5-exact muse-glimmer-1.5-30b test_hard,H5-exact,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"H5-exact × 5 configurations, test_hard",supported,0.0028997100289971,0.0028997100289971
+H5-exact qwen4-35b-a3b test_hard,H5-exact,qwen4-35b-a3b,test_hard,secondary replication (hard),"H5-exact × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H5-exact qwen4-35b-a3b-none test_hard,H5-exact,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"H5-exact × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet gemma-4-31b test_hard,H5-falsedet,gemma-4-31b,test_hard,secondary replication (hard),"H5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet gpt-oss-120b test_hard,H5-falsedet,gpt-oss-120b,test_hard,secondary replication (hard),"H5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet muse-glimmer-1.5-30b test_hard,H5-falsedet,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"H5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet qwen4-35b-a3b test_hard,H5-falsedet,qwen4-35b-a3b,test_hard,secondary replication (hard),"H5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet qwen4-35b-a3b-none test_hard,H5-falsedet,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"H5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S1a gemma-4-31b test_hard,S1a,gemma-4-31b,test_hard,secondary replication (hard),"S1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S1a gpt-oss-120b test_hard,S1a,gpt-oss-120b,test_hard,secondary replication (hard),"S1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S1a muse-glimmer-1.5-30b test_hard,S1a,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S1a qwen4-35b-a3b test_hard,S1a,qwen4-35b-a3b,test_hard,secondary replication (hard),"S1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S1a qwen4-35b-a3b-none test_hard,S1a,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S1a × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S1b gemma-4-31b test_hard,S1b,gemma-4-31b,test_hard,secondary replication (hard),"S1b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S1b gpt-oss-120b test_hard,S1b,gpt-oss-120b,test_hard,secondary replication (hard),"S1b × 5 configurations, test_hard",supported,0.00039996000399960006,0.0011998800119988001
+S1b muse-glimmer-1.5-30b test_hard,S1b,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S1b × 5 configurations, test_hard",supported,0.015625,0.03125
+S1b qwen4-35b-a3b test_hard,S1b,qwen4-35b-a3b,test_hard,secondary replication (hard),"S1b × 5 configurations, test_hard",not supported,0.5807419258074192,0.5807419258074192
+S1b qwen4-35b-a3b-none test_hard,S1b,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S1b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2 gemma-4-31b test_hard,S2,gemma-4-31b,test_hard,secondary replication (hard),"S2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2 gpt-oss-120b test_hard,S2,gpt-oss-120b,test_hard,secondary replication (hard),"S2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2 muse-glimmer-1.5-30b test_hard,S2,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2 qwen4-35b-a3b test_hard,S2,qwen4-35b-a3b,test_hard,secondary replication (hard),"S2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2 qwen4-35b-a3b-none test_hard,S2,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S2 × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2b gemma-4-31b test_hard,S2b,gemma-4-31b,test_hard,secondary replication (hard),"S2b × 5 configurations, test_hard",supported,0.00019998000199980003,0.0004999500049995
+S2b gpt-oss-120b test_hard,S2b,gpt-oss-120b,test_hard,secondary replication (hard),"S2b × 5 configurations, test_hard",not supported,0.6191380861913809,0.6191380861913809
+S2b muse-glimmer-1.5-30b test_hard,S2b,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S2b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2b qwen4-35b-a3b test_hard,S2b,qwen4-35b-a3b,test_hard,secondary replication (hard),"S2b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S2b qwen4-35b-a3b-none test_hard,S2b,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S2b × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact gemma-4-31b test_hard,S5-exact,gemma-4-31b,test_hard,secondary replication (hard),"S5-exact × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact gpt-oss-120b test_hard,S5-exact,gpt-oss-120b,test_hard,secondary replication (hard),"S5-exact × 5 configurations, test_hard",supported,0.00039996000399960006,0.0007999200079992001
+S5-exact muse-glimmer-1.5-30b test_hard,S5-exact,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S5-exact × 5 configurations, test_hard",supported,0.0028997100289971,0.0028997100289971
+S5-exact qwen4-35b-a3b test_hard,S5-exact,qwen4-35b-a3b,test_hard,secondary replication (hard),"S5-exact × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact qwen4-35b-a3b-none test_hard,S5-exact,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S5-exact × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet gemma-4-31b test_hard,S5-falsedet,gemma-4-31b,test_hard,secondary replication (hard),"S5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet gpt-oss-120b test_hard,S5-falsedet,gpt-oss-120b,test_hard,secondary replication (hard),"S5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet muse-glimmer-1.5-30b test_hard,S5-falsedet,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet qwen4-35b-a3b test_hard,S5-falsedet,qwen4-35b-a3b,test_hard,secondary replication (hard),"S5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet qwen4-35b-a3b-none test_hard,S5-falsedet,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S5-falsedet × 5 configurations, test_hard",supported,9.999000099990002e-05,0.0004999500049995
+S0-exact gemma-4-31b test_hard,S0-exact,gemma-4-31b,test_hard,secondary replication (hard),"S0-exact × 5 configurations, test_hard",descriptive,1.0,1.0
+S0-exact gpt-oss-120b test_hard,S0-exact,gpt-oss-120b,test_hard,secondary replication (hard),"S0-exact × 5 configurations, test_hard",descriptive,0.0015998400159984002,0.006399360063993601
+S0-exact muse-glimmer-1.5-30b test_hard,S0-exact,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S0-exact × 5 configurations, test_hard",descriptive,1.0,1.0
+S0-exact qwen4-35b-a3b test_hard,S0-exact,qwen4-35b-a3b,test_hard,secondary replication (hard),"S0-exact × 5 configurations, test_hard",descriptive,0.7225277472252775,1.0
+S0-exact qwen4-35b-a3b-none test_hard,S0-exact,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S0-exact × 5 configurations, test_hard",descriptive,9.999000099990002e-05,0.0004999500049995
+S0-falsedet gemma-4-31b test_hard,S0-falsedet,gemma-4-31b,test_hard,secondary replication (hard),"S0-falsedet × 5 configurations, test_hard",descriptive,0.000244140625,0.0009765625
+S0-falsedet gpt-oss-120b test_hard,S0-falsedet,gpt-oss-120b,test_hard,secondary replication (hard),"S0-falsedet × 5 configurations, test_hard",descriptive,0.5,1.0
+S0-falsedet muse-glimmer-1.5-30b test_hard,S0-falsedet,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),"S0-falsedet × 5 configurations, test_hard",descriptive,1.0,1.0
+S0-falsedet qwen4-35b-a3b test_hard,S0-falsedet,qwen4-35b-a3b,test_hard,secondary replication (hard),"S0-falsedet × 5 configurations, test_hard",descriptive,0.000244140625,0.0009765625
+S0-falsedet qwen4-35b-a3b-none test_hard,S0-falsedet,qwen4-35b-a3b-none,test_hard,secondary replication (hard),"S0-falsedet × 5 configurations, test_hard",descriptive,9.999000099990002e-05,0.0004999500049995
+H1a gemma-4-31b test_stress,H1a,gemma-4-31b,test_stress,descriptive (stress),"H1a × 5 configurations, test_stress",supported,0.0078125,0.0078125
+H1a gpt-oss-120b test_stress,H1a,gpt-oss-120b,test_stress,descriptive (stress),"H1a × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H1a muse-glimmer-1.5-30b test_stress,H1a,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"H1a × 5 configurations, test_stress",supported,0.001953125,0.00390625
+H1a qwen4-35b-a3b test_stress,H1a,qwen4-35b-a3b,test_stress,descriptive (stress),"H1a × 5 configurations, test_stress",supported,0.00019998000199980003,0.0005999400059994001
+H1a qwen4-35b-a3b-none test_stress,H1a,qwen4-35b-a3b-none,test_stress,descriptive (stress),"H1a × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H1b gemma-4-31b test_stress,H1b,gemma-4-31b,test_stress,descriptive (stress),"H1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+H1b gpt-oss-120b test_stress,H1b,gpt-oss-120b,test_stress,descriptive (stress),"H1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+H1b muse-glimmer-1.5-30b test_stress,H1b,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"H1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+H1b qwen4-35b-a3b test_stress,H1b,qwen4-35b-a3b,test_stress,descriptive (stress),"H1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+H1b qwen4-35b-a3b-none test_stress,H1b,qwen4-35b-a3b-none,test_stress,descriptive (stress),"H1b × 5 configurations, test_stress",not supported (2 discordant families),0.5,1.0
+H2 gemma-4-31b test_stress,H2,gemma-4-31b,test_stress,descriptive (stress),"H2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H2 gpt-oss-120b test_stress,H2,gpt-oss-120b,test_stress,descriptive (stress),"H2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H2 muse-glimmer-1.5-30b test_stress,H2,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"H2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H2 qwen4-35b-a3b test_stress,H2,qwen4-35b-a3b,test_stress,descriptive (stress),"H2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H2 qwen4-35b-a3b-none test_stress,H2,qwen4-35b-a3b-none,test_stress,descriptive (stress),"H2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H2b gemma-4-31b test_stress,H2b,gemma-4-31b,test_stress,descriptive (stress),"H2b × 5 configurations, test_stress",supported,0.0017998200179982,0.0017998200179982
+H2b gpt-oss-120b test_stress,H2b,gpt-oss-120b,test_stress,descriptive (stress),"H2b × 5 configurations, test_stress",supported,0.0007999200079992001,0.0015998400159984002
+H2b muse-glimmer-1.5-30b test_stress,H2b,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"H2b × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H2b qwen4-35b-a3b test_stress,H2b,qwen4-35b-a3b,test_stress,descriptive (stress),"H2b × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H2b qwen4-35b-a3b-none test_stress,H2b,qwen4-35b-a3b-none,test_stress,descriptive (stress),"H2b × 5 configurations, test_stress",supported,0.00019998000199980003,0.0005999400059994001
+H3 gemma-4-31b test_stress,H3,gemma-4-31b,test_stress,descriptive (stress),none (non-inferiority),not shown,0.8147185281471853,
+H3 gpt-oss-120b test_stress,H3,gpt-oss-120b,test_stress,descriptive (stress),none (non-inferiority),not shown,0.5125487451254874,
+H3 muse-glimmer-1.5-30b test_stress,H3,muse-glimmer-1.5-30b,test_stress,descriptive (stress),none (non-inferiority),non-inferior,0.3244675532446755,
+H3 qwen4-35b-a3b test_stress,H3,qwen4-35b-a3b,test_stress,descriptive (stress),none (non-inferiority),not shown,0.9087091290870913,
+H3 qwen4-35b-a3b-none test_stress,H3,qwen4-35b-a3b-none,test_stress,descriptive (stress),none (non-inferiority),not shown,0.5337466253374663,
+H5-exact gemma-4-31b test_stress,H5-exact,gemma-4-31b,test_stress,descriptive (stress),"H5-exact × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H5-exact gpt-oss-120b test_stress,H5-exact,gpt-oss-120b,test_stress,descriptive (stress),"H5-exact × 5 configurations, test_stress",supported,0.0008999100089991,0.0015998400159984002
+H5-exact muse-glimmer-1.5-30b test_stress,H5-exact,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"H5-exact × 5 configurations, test_stress",supported,0.0007999200079992001,0.0015998400159984002
+H5-exact qwen4-35b-a3b test_stress,H5-exact,qwen4-35b-a3b,test_stress,descriptive (stress),"H5-exact × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H5-exact qwen4-35b-a3b-none test_stress,H5-exact,qwen4-35b-a3b-none,test_stress,descriptive (stress),"H5-exact × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+H5-falsedet gemma-4-31b test_stress,H5-falsedet,gemma-4-31b,test_stress,descriptive (stress),"H5-falsedet × 5 configurations, test_stress",supported,0.0005999400059994001,0.0011998800119988001
+H5-falsedet gpt-oss-120b test_stress,H5-falsedet,gpt-oss-120b,test_stress,descriptive (stress),"H5-falsedet × 5 configurations, test_stress",supported,3.0517578125e-05,0.000152587890625
+H5-falsedet muse-glimmer-1.5-30b test_stress,H5-falsedet,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"H5-falsedet × 5 configurations, test_stress",supported,0.015625,0.015625
+H5-falsedet qwen4-35b-a3b test_stress,H5-falsedet,qwen4-35b-a3b,test_stress,descriptive (stress),"H5-falsedet × 5 configurations, test_stress",supported,9.999000099990002e-05,0.00039996000399960006
+H5-falsedet qwen4-35b-a3b-none test_stress,H5-falsedet,qwen4-35b-a3b-none,test_stress,descriptive (stress),"H5-falsedet × 5 configurations, test_stress",supported,9.999000099990002e-05,0.00039996000399960006
+S1a gemma-4-31b test_stress,S1a,gemma-4-31b,test_stress,descriptive (stress),"S1a × 5 configurations, test_stress",supported,0.001953125,0.00390625
+S1a gpt-oss-120b test_stress,S1a,gpt-oss-120b,test_stress,descriptive (stress),"S1a × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S1a muse-glimmer-1.5-30b test_stress,S1a,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S1a × 5 configurations, test_stress",supported,0.001953125,0.00390625
+S1a qwen4-35b-a3b test_stress,S1a,qwen4-35b-a3b,test_stress,descriptive (stress),"S1a × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S1a qwen4-35b-a3b-none test_stress,S1a,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S1a × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S1b gemma-4-31b test_stress,S1b,gemma-4-31b,test_stress,descriptive (stress),"S1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+S1b gpt-oss-120b test_stress,S1b,gpt-oss-120b,test_stress,descriptive (stress),"S1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+S1b muse-glimmer-1.5-30b test_stress,S1b,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+S1b qwen4-35b-a3b test_stress,S1b,qwen4-35b-a3b,test_stress,descriptive (stress),"S1b × 5 configurations, test_stress",not supported (0 discordant families),1.0,1.0
+S1b qwen4-35b-a3b-none test_stress,S1b,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S1b × 5 configurations, test_stress",not supported (2 discordant families),0.5,1.0
+S2 gemma-4-31b test_stress,S2,gemma-4-31b,test_stress,descriptive (stress),"S2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S2 gpt-oss-120b test_stress,S2,gpt-oss-120b,test_stress,descriptive (stress),"S2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S2 muse-glimmer-1.5-30b test_stress,S2,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S2 qwen4-35b-a3b test_stress,S2,qwen4-35b-a3b,test_stress,descriptive (stress),"S2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S2 qwen4-35b-a3b-none test_stress,S2,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S2 × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S2b gemma-4-31b test_stress,S2b,gemma-4-31b,test_stress,descriptive (stress),"S2b × 5 configurations, test_stress",supported,0.0017998200179982,0.0017998200179982
+S2b gpt-oss-120b test_stress,S2b,gpt-oss-120b,test_stress,descriptive (stress),"S2b × 5 configurations, test_stress",supported,0.0007999200079992001,0.0015998400159984002
+S2b muse-glimmer-1.5-30b test_stress,S2b,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S2b × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S2b qwen4-35b-a3b test_stress,S2b,qwen4-35b-a3b,test_stress,descriptive (stress),"S2b × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S2b qwen4-35b-a3b-none test_stress,S2b,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S2b × 5 configurations, test_stress",supported,0.00019998000199980003,0.0005999400059994001
+S5-exact gemma-4-31b test_stress,S5-exact,gemma-4-31b,test_stress,descriptive (stress),"S5-exact × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact gpt-oss-120b test_stress,S5-exact,gpt-oss-120b,test_stress,descriptive (stress),"S5-exact × 5 configurations, test_stress",supported,0.0008999100089991,0.0015998400159984002
+S5-exact muse-glimmer-1.5-30b test_stress,S5-exact,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S5-exact × 5 configurations, test_stress",supported,0.0007999200079992001,0.0015998400159984002
+S5-exact qwen4-35b-a3b test_stress,S5-exact,qwen4-35b-a3b,test_stress,descriptive (stress),"S5-exact × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S5-exact qwen4-35b-a3b-none test_stress,S5-exact,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S5-exact × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet gemma-4-31b test_stress,S5-falsedet,gemma-4-31b,test_stress,descriptive (stress),"S5-falsedet × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet gpt-oss-120b test_stress,S5-falsedet,gpt-oss-120b,test_stress,descriptive (stress),"S5-falsedet × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet muse-glimmer-1.5-30b test_stress,S5-falsedet,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S5-falsedet × 5 configurations, test_stress",supported,0.015625,0.015625
+S5-falsedet qwen4-35b-a3b test_stress,S5-falsedet,qwen4-35b-a3b,test_stress,descriptive (stress),"S5-falsedet × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S5-falsedet qwen4-35b-a3b-none test_stress,S5-falsedet,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S5-falsedet × 5 configurations, test_stress",supported,9.999000099990002e-05,0.0004999500049995
+S0-exact gemma-4-31b test_stress,S0-exact,gemma-4-31b,test_stress,descriptive (stress),"S0-exact × 5 configurations, test_stress",descriptive,1.0,1.0
+S0-exact gpt-oss-120b test_stress,S0-exact,gpt-oss-120b,test_stress,descriptive (stress),"S0-exact × 5 configurations, test_stress",descriptive,1.0,1.0
+S0-exact muse-glimmer-1.5-30b test_stress,S0-exact,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S0-exact × 5 configurations, test_stress",descriptive,1.0,1.0
+S0-exact qwen4-35b-a3b test_stress,S0-exact,qwen4-35b-a3b,test_stress,descriptive (stress),"S0-exact × 5 configurations, test_stress",descriptive,1.0,1.0
+S0-exact qwen4-35b-a3b-none test_stress,S0-exact,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S0-exact × 5 configurations, test_stress",descriptive,0.5050494950504949,1.0
+S0-falsedet gemma-4-31b test_stress,S0-falsedet,gemma-4-31b,test_stress,descriptive (stress),"S0-falsedet × 5 configurations, test_stress",descriptive,0.125,0.375
+S0-falsedet gpt-oss-120b test_stress,S0-falsedet,gpt-oss-120b,test_stress,descriptive (stress),"S0-falsedet × 5 configurations, test_stress",descriptive,1.0,1.0
+S0-falsedet muse-glimmer-1.5-30b test_stress,S0-falsedet,muse-glimmer-1.5-30b,test_stress,descriptive (stress),"S0-falsedet × 5 configurations, test_stress",descriptive,1.0,1.0
+S0-falsedet qwen4-35b-a3b test_stress,S0-falsedet,qwen4-35b-a3b,test_stress,descriptive (stress),"S0-falsedet × 5 configurations, test_stress",descriptive,0.015625,0.078125
+S0-falsedet qwen4-35b-a3b-none test_stress,S0-falsedet,qwen4-35b-a3b-none,test_stress,descriptive (stress),"S0-falsedet × 5 configurations, test_stress",descriptive,0.0625,0.25
+T1 gemma-4-31b test,T1,gemma-4-31b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1 gpt-oss-120b test,T1,gpt-oss-120b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1 muse-glimmer-1.5-30b test,T1,muse-glimmer-1.5-30b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1 qwen4-35b-a3b test,T1,qwen4-35b-a3b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1 qwen4-35b-a3b-none test,T1,qwen4-35b-a3b-none,test,"prespecified secondary target (research benchmark, not safety)",none,no,,
+T1-H gemma-4-31b test,T1-H,gemma-4-31b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1-H gpt-oss-120b test,T1-H,gpt-oss-120b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1-H muse-glimmer-1.5-30b test,T1-H,muse-glimmer-1.5-30b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1-H qwen4-35b-a3b test,T1-H,qwen4-35b-a3b,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+T1-H qwen4-35b-a3b-none test,T1-H,qwen4-35b-a3b-none,test,"prespecified secondary target (research benchmark, not safety)",none,yes,,
+sens-H1a gemma-4-31b test,sens-H1a,gemma-4-31b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a gpt-oss-120b test,sens-H1a,gpt-oss-120b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a muse-glimmer-1.5-30b test,sens-H1a,muse-glimmer-1.5-30b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a qwen4-35b-a3b test,sens-H1a,qwen4-35b-a3b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a qwen4-35b-a3b-none test,sens-H1a,qwen4-35b-a3b-none,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 gemma-4-31b test,sens-H2,gemma-4-31b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 gpt-oss-120b test,sens-H2,gpt-oss-120b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 muse-glimmer-1.5-30b test,sens-H2,muse-glimmer-1.5-30b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 qwen4-35b-a3b test,sens-H2,qwen4-35b-a3b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 qwen4-35b-a3b-none test,sens-H2,qwen4-35b-a3b-none,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact gemma-4-31b test,sens-H5-exact,gemma-4-31b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact gpt-oss-120b test,sens-H5-exact,gpt-oss-120b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact muse-glimmer-1.5-30b test,sens-H5-exact,muse-glimmer-1.5-30b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact qwen4-35b-a3b test,sens-H5-exact,qwen4-35b-a3b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact qwen4-35b-a3b-none test,sens-H5-exact,qwen4-35b-a3b-none,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet gemma-4-31b test,sens-H5-falsedet,gemma-4-31b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet gpt-oss-120b test,sens-H5-falsedet,gpt-oss-120b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet muse-glimmer-1.5-30b test,sens-H5-falsedet,muse-glimmer-1.5-30b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet qwen4-35b-a3b test,sens-H5-falsedet,qwen4-35b-a3b,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet qwen4-35b-a3b-none test,sens-H5-falsedet,qwen4-35b-a3b-none,test,descriptive sensitivity (A26; no Holm claim),none,supported,,
+T1 gemma-4-31b test_hard,T1,gemma-4-31b,test_hard,secondary replication (hard),none,no,,
+T1 gpt-oss-120b test_hard,T1,gpt-oss-120b,test_hard,secondary replication (hard),none,no,,
+T1 muse-glimmer-1.5-30b test_hard,T1,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),none,no,,
+T1 qwen4-35b-a3b test_hard,T1,qwen4-35b-a3b,test_hard,secondary replication (hard),none,no,,
+T1 qwen4-35b-a3b-none test_hard,T1,qwen4-35b-a3b-none,test_hard,secondary replication (hard),none,no,,
+T1-H gemma-4-31b test_hard,T1-H,gemma-4-31b,test_hard,secondary replication (hard),none,yes,,
+T1-H gpt-oss-120b test_hard,T1-H,gpt-oss-120b,test_hard,secondary replication (hard),none,no,,
+T1-H muse-glimmer-1.5-30b test_hard,T1-H,muse-glimmer-1.5-30b,test_hard,secondary replication (hard),none,no,,
+T1-H qwen4-35b-a3b test_hard,T1-H,qwen4-35b-a3b,test_hard,secondary replication (hard),none,no,,
+T1-H qwen4-35b-a3b-none test_hard,T1-H,qwen4-35b-a3b-none,test_hard,secondary replication (hard),none,no,,
+sens-H1a gemma-4-31b test_hard,sens-H1a,gemma-4-31b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a gpt-oss-120b test_hard,sens-H1a,gpt-oss-120b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a muse-glimmer-1.5-30b test_hard,sens-H1a,muse-glimmer-1.5-30b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a qwen4-35b-a3b test_hard,sens-H1a,qwen4-35b-a3b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a qwen4-35b-a3b-none test_hard,sens-H1a,qwen4-35b-a3b-none,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 gemma-4-31b test_hard,sens-H2,gemma-4-31b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 gpt-oss-120b test_hard,sens-H2,gpt-oss-120b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 muse-glimmer-1.5-30b test_hard,sens-H2,muse-glimmer-1.5-30b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 qwen4-35b-a3b test_hard,sens-H2,qwen4-35b-a3b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 qwen4-35b-a3b-none test_hard,sens-H2,qwen4-35b-a3b-none,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact gemma-4-31b test_hard,sens-H5-exact,gemma-4-31b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact gpt-oss-120b test_hard,sens-H5-exact,gpt-oss-120b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact muse-glimmer-1.5-30b test_hard,sens-H5-exact,muse-glimmer-1.5-30b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact qwen4-35b-a3b test_hard,sens-H5-exact,qwen4-35b-a3b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact qwen4-35b-a3b-none test_hard,sens-H5-exact,qwen4-35b-a3b-none,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet gemma-4-31b test_hard,sens-H5-falsedet,gemma-4-31b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet gpt-oss-120b test_hard,sens-H5-falsedet,gpt-oss-120b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet muse-glimmer-1.5-30b test_hard,sens-H5-falsedet,muse-glimmer-1.5-30b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet qwen4-35b-a3b test_hard,sens-H5-falsedet,qwen4-35b-a3b,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet qwen4-35b-a3b-none test_hard,sens-H5-falsedet,qwen4-35b-a3b-none,test_hard,descriptive sensitivity (A26; no Holm claim),none,supported,,
+T1 gemma-4-31b test_stress,T1,gemma-4-31b,test_stress,descriptive (stress),none,no,,
+T1 gpt-oss-120b test_stress,T1,gpt-oss-120b,test_stress,descriptive (stress),none,no,,
+T1 muse-glimmer-1.5-30b test_stress,T1,muse-glimmer-1.5-30b,test_stress,descriptive (stress),none,no,,
+T1 qwen4-35b-a3b test_stress,T1,qwen4-35b-a3b,test_stress,descriptive (stress),none,no,,
+T1 qwen4-35b-a3b-none test_stress,T1,qwen4-35b-a3b-none,test_stress,descriptive (stress),none,no,,
+T1-H gemma-4-31b test_stress,T1-H,gemma-4-31b,test_stress,descriptive (stress),none,no,,
+T1-H gpt-oss-120b test_stress,T1-H,gpt-oss-120b,test_stress,descriptive (stress),none,no,,
+T1-H muse-glimmer-1.5-30b test_stress,T1-H,muse-glimmer-1.5-30b,test_stress,descriptive (stress),none,no,,
+T1-H qwen4-35b-a3b test_stress,T1-H,qwen4-35b-a3b,test_stress,descriptive (stress),none,no,,
+T1-H qwen4-35b-a3b-none test_stress,T1-H,qwen4-35b-a3b-none,test_stress,descriptive (stress),none,no,,
+sens-H1a gemma-4-31b test_stress,sens-H1a,gemma-4-31b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a gpt-oss-120b test_stress,sens-H1a,gpt-oss-120b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a muse-glimmer-1.5-30b test_stress,sens-H1a,muse-glimmer-1.5-30b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a qwen4-35b-a3b test_stress,sens-H1a,qwen4-35b-a3b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H1a qwen4-35b-a3b-none test_stress,sens-H1a,qwen4-35b-a3b-none,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 gemma-4-31b test_stress,sens-H2,gemma-4-31b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 gpt-oss-120b test_stress,sens-H2,gpt-oss-120b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 muse-glimmer-1.5-30b test_stress,sens-H2,muse-glimmer-1.5-30b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 qwen4-35b-a3b test_stress,sens-H2,qwen4-35b-a3b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H2 qwen4-35b-a3b-none test_stress,sens-H2,qwen4-35b-a3b-none,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact gemma-4-31b test_stress,sens-H5-exact,gemma-4-31b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact gpt-oss-120b test_stress,sens-H5-exact,gpt-oss-120b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact muse-glimmer-1.5-30b test_stress,sens-H5-exact,muse-glimmer-1.5-30b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact qwen4-35b-a3b test_stress,sens-H5-exact,qwen4-35b-a3b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-exact qwen4-35b-a3b-none test_stress,sens-H5-exact,qwen4-35b-a3b-none,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet gemma-4-31b test_stress,sens-H5-falsedet,gemma-4-31b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet gpt-oss-120b test_stress,sens-H5-falsedet,gpt-oss-120b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet muse-glimmer-1.5-30b test_stress,sens-H5-falsedet,muse-glimmer-1.5-30b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet qwen4-35b-a3b test_stress,sens-H5-falsedet,qwen4-35b-a3b,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+sens-H5-falsedet qwen4-35b-a3b-none test_stress,sens-H5-falsedet,qwen4-35b-a3b-none,test_stress,descriptive sensitivity (A26; no Holm claim),none,supported,,
+"post-study C1, ANCHOR-D, B0-C (convention-matched external)",,all,external,exploratory,none,descriptive,,
+revision R1 Phase A/B analyses (A1–A9),,all,all,exploratory,none,descriptive,,

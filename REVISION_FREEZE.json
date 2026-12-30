@@ -1,0 +1,34 @@
+{
+  "stage": "approved",
+  "created": "2026-12-28T08:21:47-05:00",
+  "files": {
+    "PROTOCOL_REVISION_R1.md": "036e6928504a60ebe7e8fa37be90eaf422f1da0ddd6124154ac8c8b83b4b5bc3",
+    "scripts/revision/c_prompts.py": "1cf3076b56d66e259ebeb6168f8305f1cac7e24e3e641bec5313a33444fbc13c",
+    "scripts/revision/run_vllm_rev.py": "d313df135792aed1d9d5696dd37fd663e02fe8e9115fe44870c9f956a4ea74ba",
+    "scripts/revision/c_score.py": "dc98d9ff09930cb097da65fe0566fe7126a318d36be6254f12196630756b3da1",
+    "scripts/revision/rev_freeze.py": "7efcd52651ccdf060a812e0a6984668e171a078c456ad6e83d32f00db1c8282e",
+    "scripts/revision/common.py": "73660f3d0cef4b802480eaadc10075aff0391ebb4d8c8d25dbc9af04e0f250d6",
+    "tests/revision/test_phase_c.py": "6e1d88ea7e5882c1f1f32fc58166cae08c536cdbfa3e323214850541a873edce",
+    "results/revision/C_fewshot_examples.json": "c2433646291013dd1dfe34aee3b505c6e4b79b87248f15a1b8a215179b64d598",
+    "anchorcalc/llm_io.py": "825ca7bd9fe4b4783fec2d644cf09452fa8a259aed5b21669ea63d803bd5b5f8",
+    "anchorcalc/metrics.py": "35e1f91d785952f6f334be5a35aeed02c7342891c1034c7d9363754aa82c34ef",
+    "anchorcalc/stats.py": "be30006739c553b7b7b26f380a1b6af50eabf2e57b1885d995c4d8afdf5657b7",
+    "anchorcalc/rules.py": "85e83f61a185621e396ec6db4e464e38987b361d4b38135cd68f945b74f81e92",
+    "configs/models.yaml": "64bc24ed551132b6beb8222480e1883b485c0919698cc5a23376577e63dddb8d",
+    "data/test.jsonl": "b0d4cca1db6e408e4ced75e11eee248e7a13956e96bbe7f7b13bcbe4f1c67be8",
+    "data/test_hard.jsonl": "533a2da243dc886ceaa3e7e1e2e7ba789efa1cd22a539567335f5ee95ff334b1",
+    "data/test_stress.jsonl": "d4d8bc993c956895ac046de883ec7606aaa0fe905f6874bf3033a8a6c9c178eb",
+    "data/dev.jsonl": "75d95b85792ef8f7f21c56c0db6f674064baa463784e81442d2fac9e076a0099",
+    "data/pilot2.jsonl": "464ed4d01b9a60242734f42f2b2fa7ad2501786aa23d1bb398013442e9723d89",
+    "archive/v2.1/pilot1_families.txt": "5431cca0d88104be8d06d702b053952d813cceff33885af4d18881c4d5e884b9",
+    "FREEZE_FINAL.json": "e642181a59c300b1dbde6de569508e6ad459b6ffc7eaa69cd3e0f3b1c185154a"
+  },
+  "chain": {
+    "v2.3 FREEZE_FINAL.json combined": "a65b105409b35a573557cb826609aff656e634548318238ffc7518a03f9f0850",
+    "v2.3 FREEZE_FINAL.json file": "e642181a59c300b1dbde6de569508e6ad459b6ffc7eaa69cd3e0f3b1c185154a",
+    "post-study PS_FREEZE.json file": "ec3f72683e28f5d320239fc1cda54053be86d763e809f418642ba0f781818b9d"
+  },
+  "combined_sha256": "e6d862308e1d97c747a0064328f55086c3ffb27f10140e2e3d2d547018efbfb8",
+  "approved_by": "manikm (author; written approval 2026-12-28)",
+  "approved": "2026-12-28T13:48:44-05:00"
+}

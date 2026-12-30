@@ -1,0 +1,6 @@
+# CPU analysis environment (v2.3 A28): scoring, gates, statistics, tests, analysis.
+# Exact pins = the isolated env_cpu used for Pilot 2 validation and rescoring (Python 3.12.16).
+# The GPU environments (vLLM) do not need these and are not changed; scripts/check_env.py verifies them.
+numpy==2.3.5
+PyYAML==6.0.5
+scipy==1.18.1

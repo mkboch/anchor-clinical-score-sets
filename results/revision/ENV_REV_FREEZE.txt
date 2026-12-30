@@ -1,0 +1,14 @@
+# REVISION R1 — post hoc analysis of archived outputs (Phase A/B): pip freeze of the isolated revision env env_rev (figures only)
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.3.5
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+PyYAML==6.0.5
+scipy==1.18.1
+tzdata==2026.6

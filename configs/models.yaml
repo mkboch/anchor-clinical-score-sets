@@ -1,0 +1,85 @@
+# Model registry for run_vllm.py. IDs, licenses and revisions verified against the
+# Hugging Face API on 2026-12-21 (see results/ENV/MODEL_VERIFICATION.md). `env` names the
+# project-local Python environment that can load the architecture.
+# Footprints are weights only; KV cache needs headroom. Pilot runs use one H100 (tp: 1)
+# because only one GPU was free on axis2; tp is recorded in every run's meta.json.
+#
+# v2.2 (amendment A13, decision D5): Pilot 2 configurations =
+#   qwen4-35b-a3b (reasoning low, primary)   qwen4-35b-a3b-none (reasoning none: ablation; separate registry key)
+#   gpt-oss-120b (medium)   muse-glimmer-1.5-30b (low)   gemma-4-31b (tp 2, full 32k context)
+# Mistral Small 4 is not used. Glimmer 1.0 kept for provenance only.
+
+models:
+  qwen4-35b-a3b:            # Apache-2.0, created 2026-12-03; MoE 35B / 3B active (Qwen4MoeForConditionalGeneration)
+    hf_id: Qwen/Qwen4-35B-A3B
+    revision: c93e56b88723044caa5fb44d752795e41f7a0cc8
+    env: env_nightly        # vLLM >= 0.36 (nightly) required; 0.35.0 lacks the architecture
+    trust_remote_code: true # reference tokenizer requires it (model card)
+    tp: 1
+    max_num_seqs: 64        # one H100: only ~117 linear-attention (Mamba) cache blocks after weights
+    max_model_len: 32768
+    max_tokens: 16384
+    temperature: 0.0
+    chat_template_kwargs: {reasoning_effort: low}   # vLLM spelling: xhigh|high|low|none ("none" = card's "off")
+
+  qwen4-35b-a3b-none:       # same weights and engine as qwen4-35b-a3b; reasoning ablation (D5)
+    hf_id: Qwen/Qwen4-35B-A3B
+    revision: c93e56b88723044caa5fb44d752795e41f7a0cc8
+    env: env_nightly
+    trust_remote_code: true
+    tp: 1
+    max_num_seqs: 64
+    max_model_len: 32768
+    max_tokens: 16384
+    temperature: 0.0
+    chat_template_kwargs: {reasoning_effort: none}
+
+  muse-glimmer-1.5-30b:     # Apache-2.0 (+ Usage Policy), created 2026-12-10; dense 29.6B incl. vision encoder
+    hf_id: meta-models/Muse-Glimmer-1.5-30B
+    revision: 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa
+    env: env                # MuseGlimmerForConditionalGeneration registered in vLLM 0.35.0; 1.5-specific
+                            # vision changes are in unmerged vLLM PR #75696 (text-only use; smoke-tested)
+    tp: 1
+    max_model_len: 32768
+    max_tokens: 16384
+    temperature: 0.0
+    chat_template_kwargs: {reasoning_effort: low}   # card: low|medium|high|xhigh (default xhigh)
+
+  muse-glimmer-30b:         # Apache-2.0, 2026-08 (Glimmer 1.0); superseded by 1.5 above
+    hf_id: meta-models/Muse-Glimmer-30B
+    revision: 1b461a261934254dc8f8a1cdce71687c72498b50
+    env: env
+    tp: 1
+    max_model_len: 32768
+    max_tokens: 16384
+    temperature: 0.0
+    chat_template_kwargs: {}
+
+  gemma-4-31b:              # Apache-2.0, created 2026-03-11; dense 30.7B (cached on axis2)
+    hf_id: google/gemma-4-31b-it   # canonical google/gemma-4-31B-it (HF redirects); lowercase = existing cache
+    revision: 842da3794eaa0b77d5f08bae87a17459d91ff475
+    env: env
+    tp: 2                   # v2.2 (D5): full 32k context needs TP=2; the 9,216-token single-GPU smoke
+                            # setting left KV cache for ~1 concurrent request and would truncate long notes
+    max_model_len: 32768
+    max_tokens: 8192
+    temperature: 0.0
+
+  gpt-oss-120b:             # Apache-2.0, 2025-08; MoE 117B / 5.1B active, native MXFP4 (~61 GB; cached on axis2)
+    hf_id: openai/gpt-oss-120b
+    revision: b5c939de8f754692c1647ca79fbf85e8c1e70f8a
+    env: env
+    tp: 1
+    max_model_len: 32768
+    max_tokens: 16384
+    temperature: 0.0
+    chat_template_kwargs: {reasoning_effort: medium}
+
+  mistral-small-4:          # Apache-2.0, 2026-01/03; MoE 119B / 6B active (~240 GB BF16) — needs 4 GPUs; not used
+    hf_id: mistralai/Mistral-Small-4-119B-2603
+    revision: 7ecb947bde3885a67436a956c76681660eb32456
+    env: env
+    tp: 4
+    max_model_len: 32768
+    max_tokens: 8192
+    temperature: 0.0

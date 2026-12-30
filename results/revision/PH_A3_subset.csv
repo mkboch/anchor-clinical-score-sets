@@ -1,0 +1,17 @@
+# REVISION R1 Round 2 — post hoc analysis of archived outputs (descriptive)
+split,config,pairs_valid,same_evidence_hash,violations,b2_singleton,narrowed_singleton_exact,narrowed_singleton_fd,fd_anchor,fd_b2,n
+test,gemma-4-31b,2760,2760,0,1563,41,0,12,12,2760
+test,gpt-oss-120b,2760,2760,0,1548,40,0,8,8,2760
+test,muse-glimmer-1.5-30b,2760,2760,0,1598,42,0,1,1,2760
+test,qwen4-35b-a3b,2760,2760,0,1595,42,0,25,25,2760
+test,qwen4-35b-a3b-none,2754,2760,0,1564,38,2,39,37,2760
+test_hard,gemma-4-31b,2760,2760,0,1167,21,5,45,40,2760
+test_hard,gpt-oss-120b,2760,2760,0,1151,18,2,46,44,2760
+test_hard,muse-glimmer-1.5-30b,2760,2760,0,1490,32,1,48,47,2760
+test_hard,qwen4-35b-a3b,2758,2760,0,1559,34,0,53,53,2760
+test_hard,qwen4-35b-a3b-none,2723,2760,0,1470,28,2,125,123,2760
+test_stress,gemma-4-31b,780,780,0,409,0,0,4,4,780
+test_stress,gpt-oss-120b,780,780,0,408,0,0,1,1,780
+test_stress,muse-glimmer-1.5-30b,780,780,0,435,0,0,0,0,780
+test_stress,qwen4-35b-a3b,779,780,0,426,0,0,11,11,780
+test_stress,qwen4-35b-a3b-none,778,780,0,402,0,0,9,9,780

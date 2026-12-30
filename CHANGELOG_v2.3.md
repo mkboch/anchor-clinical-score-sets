@@ -1,0 +1,40 @@
+# ANCHOR v2.3 — change log (final amendment after Pilot 2, 2026-12-21)
+
+Baseline: the v2.2.1 tree as run in Pilot 2 (tag `v2.2.1-received`, freeze combined `b17167b8…7997afa`) plus
+the Pilot 2 results commit `affe666` (review package `anchor_v2.2.1_pilot2_review.zip`, sha256 `3fa2491a…babd36`).
+Instruction: the investigators approved proceeding toward the final freeze with all five configurations, subject
+to one targeted amendment (ten points, 2026-12-21). This change log maps each point to its amendment.
+
+**Not changed:**
+- the ANCHOR parser, prompts, executor and declared assumptions;
+- baselines B0–B5;
+- datasets, gold labels and case selection (data hashes identical to `data/MANIFEST.json`);
+- hypotheses H1a–H5 and T1, with their comparisons, strata and thresholds;
+- model configurations, revisions, max_tokens, reasoning settings and context lengths;
+- the exact-quote rule;
+- repeat 0 as the confirmatory repeat.
+
+**Not done:** no held-out note was opened, no test case was generated, and no GPU run or confirmatory, hard,
+stress, external or MIMIC run was made. Every number below comes from CPU rescoring of Pilot 2 raw outputs (dev-derived data) or from the dev/dev_hard gold.
+
+| id | point | change | files | evidence |
+|---|---|---|---|---|
+| A22 | 1 | **M5 defect fixed.** M5 is computed per repeat from the raw (uncollapsed) rows: B5 calls made on valid evidence (output ≠ `no_valid_evidence`), shown as valid/calls. v2.2.1 computed it after `collapse_reps`, which kept repeat 0's `output` field and averaged `parse_ok` over all repeats. | `scripts/pilot_gate.py` | Pilot 2 defect test integrated as `tests/test_v23_amendments.py::A22M5PerRepeat` (two tests). It failed on v2.2.1 (0.952 instead of 1.000) and passes now. Pilot 2 values are unchanged (e.g. Gemma 405/414 on F1/F2), as reported. |
+| A23 | 3 | **Rare-event procedure finalized.** Two estimands: case-weighted θ_C and family-level θ_F. θ_F uses exact Clopper–Pearson on family counts. θ_C uses Clopper–Pearson on the ρ = 1 effective n (Kish effective number of families, Σm²-weighted; identical to A20 for equal family sizes). Paired differences use the family bootstrap when ≥ 5 families are discordant; otherwise Newcombe method 10 (ρ = 1 effective n). Family-level differences use Newcombe method 10. **upper(A) − estimate(B) is removed.** p is the exact sign-flip permutation (enumerated when ≤ 16 families differ). Every configuration enters Holm (m fixed); before, "not testable" comparisons were dropped, which made m data-dependent. | `anchorcalc/stats.py` (`rare_rate_ci`, `paired_rare`, `newcombe_paired`, `wilson`, `kish_clusters`, `signflip_p`), `scripts/analysis.py`, `scripts/pilot_gate.py` | `A23RareEvents` (9 tests): v2.2.1 bounds reproduced (18 → 0.1853, 360 → 0.0102); Kish n* for unequal sizes; exact family-level CP; monotonicity; paired interval ≠ upper(A) − est(B) and straddles 0 for identical arms; bootstrap threshold; exact permutation; Holm completeness; Newcombe coverage ≥ 0.92 by simulation. The v2.2.1 assertion that encoded the old fallback was replaced (archived copy in `archive/v2.2.1/tests/`). |
+| A24 | 5, 6 | **Hardened secondary variant ANCHOR-H** (H-1 SOFA rejections propagate uncertainty; H-2 variable-specific quote support and negation scope; H-3 conventional scoring timepoint validated, union on mismatch). Separate module; no primary code path changed. Lexicon 1.0 was revised once: 1.1 adds a NegEx pseudo-negation list after the Pilot 2 review showed "(time not documented): cough" read as negated (19 false drops at 1.0, 0 at 1.1). | `anchorcalc/hardened.py`, `scripts/score_runs.py` (rows ANCHOR-H, B2-marginal-H) | `A24Hardened` (7 tests): all 15,452 dev/dev_hard/pilot2 gold evidence quotes are kept; ANCHOR-H = ANCHOR on perfect extractions; H-1 opens the window and contains gold; H-3 union contains gold and ANCHOR's set. Pilot 2 (development, optimistic): false-determinate case-repeats 17 → 1; exact on F1/F2 unchanged for every configuration; F4 exact unchanged or +0.022. |
+| A25 | 9 | **Matched evidence verified.** New route `executor_h` (B5-llm-executor-H on E_H). It makes a new call only where E_H ≠ E and otherwise reuses the B5 output on byte-identical evidence. Every executor/executor_h record stores `evidence_sha256`; `score_runs.py` re-derives it and stops on mismatch. B2-marginal-H uses the same hardened inputs as ANCHOR-H. | `scripts/run_vllm.py`, `scripts/score_runs.py`, `anchorcalc/hardened.py` (`evidence_sha`) | `A25MatchedEvidence` (3 tests). Additional B5 runs: Pilot 2 rate 0–3 of 552 case-repeats per configuration, about 0–15 new B5 calls per configuration on `test`. The asymmetry is reported: H-1 and H-3 cannot be expressed in the frozen B5 prompt. |
+| A26 | 7 | **Newly diagnosed conditions = documented limitation.** No prompt or gold change. A descriptive stratum `in_episode_onset` (derived from gold facts at scoring time) and a sensitivity analysis excluding it (H1a, H2, H5). | `scripts/score_runs.py`, `scripts/analysis.py`, `PROTOCOL_v2.3.md` §3, §9.2 | `A26InEpisodeOnset`. Pilot 2 (F1/F2, 8 cases): ANCHOR exact 0.25–0.38; B0 1.000; B5 0.917–1.000. |
+| A27 | — | **Final freeze with investigator approval.** `FREEZE_FINAL.json` stage final-candidate; `freeze.py approve --by` sets stage final. `run_vllm.py` requires stage final. The frozen list now includes the hardened module, CPU pins, check_env, protocol v2.3, the full-study runner and the instruction. | `scripts/freeze.py`, `scripts/run_vllm.py` | `A27FinalFreeze` (2 tests) |
+| A28 | 2 | **CPU analysis dependencies pinned:** numpy 2.3.5, PyYAML 6.0.5, scipy 1.18.1 (Python 3.12), i.e. the Pilot 2 `env_cpu`. `scripts/check_env.py` verifies them. scipy is now imported at module load in `stats.py`, so a missing install fails immediately, not mid-analysis. | `requirements-cpu.txt`, `scripts/check_env.py`, `anchorcalc/stats.py` | `A28CpuEnvironment` |
+| A29 | 8 | **Repeat sensitivity.** Repeat 0 stays primary. On `test`, Qwen4 (low) and gpt-oss-120b also run repeats 1–2. Reported: per-repeat H1a/H2/T1/exact, the repeat-mean analysis, any-repeat false-determinate and agreement. | `scripts/analysis.py`, `server_tools/full_run.sh` | `A23A29AnalysisEndToEnd`. Dry run on Pilot 2 in `results/pilot2_v2.3_rescore/analysis_dryrun/`. |
+| — | 4 | **Primary preserved.** Rescoring the Pilot 2 raw outputs with v2.3 reproduces every v2.2.1 row value for every v2.2.1 method and column. | — | `PrimaryPreserved::test_pilot2_primary_rows_unchanged` |
+| — | 10 | **Findings preserved; source review.** `FINDINGS_REGISTER.md` lists every Pilot 1 and Pilot 2 finding, including failures, and its disposition. Clinical source review: full texts of the six derivation papers were again not accessible (Europe PMC/PMC abstracts only; publisher pages paywalled or bot-blocked; fetching from the server network was not permitted in this session). Status recorded; PDFs from the investigators are still needed. | `FINDINGS_REGISTER.md`, `RULE_AUDIT.md` §E | — |
+
+Tests: **108 pass** (81 v2.2.1, one of them revised under A23; 27 new). Output: `results/TEST_RESULTS_v2.3.txt`.
+
+## Consequences to report, not hide
+- **M2 still cannot pass at pilot scale.** M2 now shows "no" for every configuration because its paired interval spans about ±0.17 with 18 families. Under v2.2.1 it was "no (rare: bound)". M2 is never used for selection.
+- **Fewer configurations may be declared supported.** H1a/H1b/H5-falsedet comparisons with fewer than 5 discordant families now enter Holm with a large p. Such a configuration cannot be declared supported, and the other configurations' Holm adjustments are slightly more conservative (m = 5 fixed).
+- **T1 may be slightly wider.** With unequal family sizes on `test`, the T1 bound can be slightly wider than under A20 (Kish n* ≤ number of families).
+- **ANCHOR-H is post hoc.** It was designed after seeing the Pilot 2 failures it fixes.
+- **Residual mechanism.** One Pilot 2 mechanism, model event-timing errors, is untouched by design.

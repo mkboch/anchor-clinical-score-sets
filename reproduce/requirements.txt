@@ -1,0 +1,4 @@
+# CPU analysis dependencies pinned by protocol amendment A28 (Python 3.12)
+numpy==2.3.5
+PyYAML==6.0.5
+scipy==1.18.1

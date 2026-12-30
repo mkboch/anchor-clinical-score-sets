@@ -1,0 +1,31 @@
+# REVISION R1 — post hoc analysis of archived outputs (Phase A/B)
+id,description,source,commit,commit_time,freeze_entered,before_first_held_out_inference
+A1,New scope PRIOR_TO_EPISODE for `prior_vte` in PERC and Wells; v2.1 EVER reading kept as sensitivity registry `RULES_EVER` and `gold_sens_ever`,CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A2,"Extraction prompt: (i) value formats for composite variables and ""never split them""; (ii) never create a timepoint for an undated value, every timepoint needs n",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A3,Gate G4 = semantic strict attribution (accepts only declared assumption A-undated; age/sex timepoint-irrelevant); all gates count every expected case (invalid =,CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A4,Hypotheses restructured: H1a/H1b ANCHOR vs B0 (set-capable); H2 vs B2; new H2b vs B0; H3 non-inferiority on identical B1-applicable subset; H5 B5 ablation; T1 0,CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A5,"B1 not applicable to task *all*: no point call, rows `applicable=0`, excluded; all B1 comparisons on identical applicable subsets.",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A6,"New baseline B5 (LLM executor): same model receives exactly the parsed, verified Evidence ANCHOR executes on (serialized), the same criteria text, the time sema",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A7,"Model configurations: Qwen4 low + none, gpt-oss medium, Glimmer 1.5 low, Gemma 4 at TP=2 / 32k",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A8,"Unit normalization: urea mmol/L (×2.8), °F, creatinine and bilirubin µmol/L; the claimed unit must agree with the quote; unknown units rejected.",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A9,Missing-value profile `medcalc` (unstated cough = absent) and SOFA MedCalc-boundary registry — external sensitivity only; boundary flags reported.,CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A10,"F4 hard renderer (alternative units, abbreviations, relative clock-time phrases, reversed chronology, grouped negations, family-history and lab distractors, fil",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A11,"Pilot 2: 18 dev families never used in Pilot 1 (3 per score) + 6 dev_hard families = 24 families, 184 cases; 3 repeats.",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A12,Repeats are repeated measurements: per-case means before any gate or CI; run-to-run agreement reported,CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A13,MedCalc-Bench train and test cases live in separate files; the scorer refuses mixed files; train is prevalence-only unless label provenance is confirmed.,CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A14,"Freeze: `scripts/freeze.py` hashes code, prompts, gates, analysis, model registry, protocol and data; `run_vllm.py` refuses to run on any mismatch.",CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A15,Deviation ids renamed DV1–DV4 (collided with decisions D1–D5); oracle B1 described as a first-mention heuristic (real LLM point extraction does better).,CHANGELOG_v2.2.md,4fa9e3b,2026-12-21T08:40:00-05:00,v2.2-pilot2-freeze,yes
+A16,G4 defect fixed,CHANGELOG_v2.2.md,a593e86,2026-12-21T13:26:44-05:00,v2.2.1-pilot2-freeze,yes
+A17,B0 receives the same rule information as B5,CHANGELOG_v2.2.md,a593e86,2026-12-21T13:26:44-05:00,v2.2.1-pilot2-freeze,yes
+A18,Complete coverage before gates; raw outputs preserved,CHANGELOG_v2.2.md,a593e86,2026-12-21T13:26:44-05:00,v2.2.1-pilot2-freeze,yes
+A19,VTE extraction independent of D1,CHANGELOG_v2.2.md,a593e86,2026-12-21T13:26:44-05:00,v2.2.1-pilot2-freeze,yes
+A20,Rare-event intervals reviewed,CHANGELOG_v2.2.md,a593e86,2026-12-21T13:26:44-05:00,v2.2.1-pilot2-freeze,yes
+A21,B1 Pilot-2 count corrected to 140 applicable cases (184 − 44 task-*all*); the brief said 138.,CHANGELOG_v2.2.md,a593e86,2026-12-21T13:26:44-05:00,v2.2.1-pilot2-freeze,yes
+A22,M5 defect fixed,CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes
+A23,Rare-event procedure finalized,CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes
+A24,Hardened secondary variant ANCHOR-H (H-1 SOFA rejections propagate uncertainty; H-2 variable-specific quote support and negation scope; H-3 conventional scoring,CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes
+A25,Matched evidence verified,CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes
+A26,Newly diagnosed conditions = documented limitation,CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes
+A27,Final freeze with investigator approval,CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes
+A28,"CPU analysis dependencies pinned: numpy 2.3.5, PyYAML 6.0.5, scipy 1.18.1 (Python 3.12), i.e",CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes
+A29,Repeat sensitivity,CHANGELOG_v2.3.md,fb251d4,2026-12-21T22:11:34-05:00,v2.3-final-freeze,yes

@@ -1,0 +1,10 @@
+=== gpt-oss-120b on GPUs 0 (env) wrapper start 2026-12-28T13:50:23-05:00 commit 0508c87f6e492a7a796fa7cfe18a906df21c3a93
+ok: a65b105409b35a573557cb826609aff656e634548318238ffc7518a03f9f0850
+ok: e6d862308e1d97c747a0064328f55086c3ffb27f10140e2e3d2d547018efbfb8 (stage approved)
+=== test gpt-oss-120b GPUs 0 start 2026-12-28T13:50:24-05:00; b0d4cca1db6e408e4ced75e11eee248e7a13956e96bbe7f7b13bcbe4f1c67be8  data/test.jsonl
+=== test gpt-oss-120b GPUs 0 exit 0 end 2026-12-28T14:27:18-05:00
+=== test_hard gpt-oss-120b GPUs 0 start 2026-12-28T14:27:19-05:00; 533a2da243dc886ceaa3e7e1e2e7ba789efa1cd22a539567335f5ee95ff334b1  data/test_hard.jsonl
+=== test_hard gpt-oss-120b GPUs 0 exit 0 end 2026-12-28T15:12:21-05:00
+=== test_stress gpt-oss-120b GPUs 0 start 2026-12-28T15:12:21-05:00; d4d8bc993c956895ac046de883ec7606aaa0fe905f6874bf3033a8a6c9c178eb  data/test_stress.jsonl
+=== test_stress gpt-oss-120b GPUs 0 exit 0 end 2026-12-28T15:24:30-05:00
+REV_C_DONE gpt-oss-120b 2026-12-28T15:24:30-05:00

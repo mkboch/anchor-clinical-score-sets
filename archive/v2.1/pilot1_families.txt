@@ -1,0 +1,18 @@
+dev:CHA2DS2-VASc#0000
+dev:CHA2DS2-VASc#0012
+dev:CHA2DS2-VASc#0013
+dev:CURB-65#0008
+dev:CURB-65#0016
+dev:CURB-65#0017
+dev:McIsaac (modified Centor)#0009
+dev:McIsaac (modified Centor)#0012
+dev:McIsaac (modified Centor)#0016
+dev:PERC#0006
+dev:PERC#0010
+dev:PERC#0019
+dev:SOFA#0005
+dev:SOFA#0008
+dev:SOFA#0016
+dev:Wells PE#0003
+dev:Wells PE#0004
+dev:Wells PE#0010

@@ -1,0 +1,11 @@
+# REVISION R1 — post hoc analysis of archived outputs (Phase A/B)
+# Addendum 2026-12-28 (author request): one-line reason per amendment A22-A29 and test-split check. Source: CHANGELOG_v2.3.md (commit fb251d4, 2026-12-21T22:11:34-05:00).
+id,change,reason_one_line,evidence_basis_named_in_changelog,used_test_split_information
+A22,M5 gate computed per repeat from raw rows,Fix a v2.2.1 defect: M5 was computed after collapsing repeats and gave 0.952 instead of 1.000,Pilot 2 raw outputs (dev-derived),no
+A23,Rare-event procedure finalized (theta_C / theta_F; exact CP; Newcombe; exact sign-flip; fixed Holm m),Remove the invalid upper(A)-estimate(B) comparison and make the Holm family size independent of the data,Simulation and Pilot 2 rescoring,no
+A24,Secondary variant ANCHOR-H (H-1 to H-3; lexicon 1.1),Address Pilot 2 failure mechanisms (17 false-determinate case-repeats) in a separate secondary variant; designed post hoc on Pilot 2,dev / dev_hard / Pilot 2 gold quotes (15452) and Pilot 2 outputs,no
+A25,Route executor_h and evidence_sha256 check,Give B5 the same hardened evidence as ANCHOR-H so the comparison is matched and verifiable,Pilot 2 outputs,no
+A26,In-episode onset declared a limitation; descriptive stratum and sensitivity analysis,Pilot 2 showed ANCHOR fails on conditions newly diagnosed during the episode; report it rather than change prompts or gold,Pilot 2 F1/F2 cases (8),no
+A27,Final freeze with investigator approval required for GPU runs,Ensure no held-out run starts before the frozen state is approved,none (procedure),no
+A28,CPU analysis dependencies pinned and checked,Make the analysis reproducible and fail early on a missing package,none (environment),no
+A29,Repeats 1-2 on test for Qwen4 (low) and gpt-oss-120b; repeat 0 primary,Quantify run-to-run variation where Pilot 2 repeat agreement was lowest (0.935 and 0.946),Pilot 2 repeat agreement,no (decided before any test output existed)

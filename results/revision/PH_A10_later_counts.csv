@@ -1,0 +1,6 @@
+# REVISION R1 Round 2 — post hoc analysis of archived outputs (descriptive)
+rule,task,cases,later_total
+PERC,requested,60,180
+PERC,all,120,180
+Wells PE,requested,60,180
+Wells PE,all,120,180

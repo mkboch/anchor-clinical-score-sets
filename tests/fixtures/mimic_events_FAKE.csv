@@ -1,0 +1,10 @@
+stay_id,hours,measure,value,value2
+FAKE1,1.0,pf,250,0
+FAKE1,6.0,pf,180,1
+FAKE1,2.0,platelets,120,
+FAKE1,3.0,bilirubin,1.5,
+FAKE1,1.5,cardio,65,none
+FAKE1,4.0,gcs,14,
+FAKE1,5.0,creatinine,1.6,
+FAKE1,23.0,urine_output_24h,450,
+FAKE1,40.0,platelets,30,

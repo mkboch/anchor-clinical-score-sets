@@ -1,0 +1,165 @@
+{
+ "_header": "# REVISION R1 \u2014 Phase C few-shot example manifest (fixed selection rule, PROTOCOL_REVISION_R1.md \u00a73); prepared before any Phase C run",
+ "examples": {
+  "CURB-65": [
+   {
+    "kind": "determinate",
+    "id": "dev:CURB-65#0000|full_conv",
+    "gold": [
+     4
+    ]
+   },
+   {
+    "kind": "timepoint-dependent",
+    "id": "dev:CURB-65#0001|full_all",
+    "gold": [
+     4,
+     5
+    ]
+   },
+   {
+    "kind": "missing evidence",
+    "id": "dev:CURB-65#0002|missing",
+    "gold": [
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "PERC": [
+   {
+    "kind": "determinate",
+    "id": "dev:PERC#0000|full_conv",
+    "gold": [
+     3
+    ]
+   },
+   {
+    "kind": "timepoint-dependent",
+    "id": "dev:PERC#0002|full_all",
+    "gold": [
+     2,
+     3
+    ]
+   },
+   {
+    "kind": "missing evidence",
+    "id": "dev:PERC#0003|missing",
+    "gold": [
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "Wells PE": [
+   {
+    "kind": "determinate",
+    "id": "dev:Wells PE#0000|full_conv",
+    "gold": [
+     11
+    ]
+   },
+   {
+    "kind": "timepoint-dependent",
+    "id": "dev:Wells PE#0002|full_all",
+    "gold": [
+     8,
+     9
+    ]
+   },
+   {
+    "kind": "missing evidence",
+    "id": "dev:Wells PE#0001|missing",
+    "gold": [
+     11,
+     13,
+     14,
+     16
+    ]
+   }
+  ],
+  "CHA2DS2-VASc": [
+   {
+    "kind": "determinate",
+    "id": "dev:CHA2DS2-VASc#0001|full_conv",
+    "gold": [
+     2
+    ]
+   },
+   {
+    "kind": "timepoint-dependent",
+    "id": "dev:CHA2DS2-VASc#0005|full_all",
+    "gold": [
+     3,
+     4
+    ]
+   },
+   {
+    "kind": "missing evidence",
+    "id": "dev:CHA2DS2-VASc#0006|missing",
+    "gold": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "McIsaac (modified Centor)": [
+   {
+    "kind": "determinate",
+    "id": "dev:McIsaac (modified Centor)#0000|full_conv",
+    "gold": [
+     0
+    ]
+   },
+   {
+    "kind": "timepoint-dependent",
+    "id": "dev:McIsaac (modified Centor)#0001|full_all",
+    "gold": [
+     0,
+     3
+    ]
+   },
+   {
+    "kind": "missing evidence",
+    "id": "dev:McIsaac (modified Centor)#0002|missing",
+    "gold": [
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "SOFA": [
+   {
+    "kind": "determinate",
+    "id": "dev:SOFA#0000|full_conv",
+    "gold": [
+     8
+    ]
+   },
+   {
+    "kind": "timepoint-dependent",
+    "id": "dev:SOFA#0001|full_all",
+    "gold": [
+     13,
+     15
+    ]
+   },
+   {
+    "kind": "missing evidence",
+    "id": "dev:SOFA#0002|missing",
+    "gold": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  ]
+ }
+}

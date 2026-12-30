@@ -1,0 +1,77 @@
+# REVISION R1 — post hoc analysis of archived outputs (Phase A/B)
+split,config,class,cases,anchor_exact,anchor_not_exact
+test,gemma-4-31b,a event time correct,5,5,0
+test,gemma-4-31b,b event time wrong,0,0,0
+test,gemma-4-31b,"c status, no event time",210,30,180
+test,gemma-4-31b,d variable missed,0,0,0
+test,gemma-4-31b,e other,0,0,0
+test,gpt-oss-120b,a event time correct,32,32,0
+test,gpt-oss-120b,b event time wrong,0,0,0
+test,gpt-oss-120b,"c status, no event time",181,29,152
+test,gpt-oss-120b,d variable missed,2,0,2
+test,gpt-oss-120b,e other,0,0,0
+test,muse-glimmer-1.5-30b,a event time correct,88,88,0
+test,muse-glimmer-1.5-30b,b event time wrong,0,0,0
+test,muse-glimmer-1.5-30b,"c status, no event time",127,23,104
+test,muse-glimmer-1.5-30b,d variable missed,0,0,0
+test,muse-glimmer-1.5-30b,e other,0,0,0
+test,qwen4-35b-a3b,a event time correct,79,78,1
+test,qwen4-35b-a3b,b event time wrong,0,0,0
+test,qwen4-35b-a3b,"c status, no event time",129,23,106
+test,qwen4-35b-a3b,d variable missed,7,4,3
+test,qwen4-35b-a3b,e other,0,0,0
+test,qwen4-35b-a3b-none,a event time correct,6,6,0
+test,qwen4-35b-a3b-none,b event time wrong,0,0,0
+test,qwen4-35b-a3b-none,"c status, no event time",188,27,161
+test,qwen4-35b-a3b-none,d variable missed,21,15,6
+test,qwen4-35b-a3b-none,e other,0,0,0
+test_hard,gemma-4-31b,a event time correct,42,18,24
+test_hard,gemma-4-31b,b event time wrong,0,0,0
+test_hard,gemma-4-31b,"c status, no event time",191,32,159
+test_hard,gemma-4-31b,d variable missed,0,0,0
+test_hard,gemma-4-31b,e other,0,0,0
+test_hard,gpt-oss-120b,a event time correct,25,19,6
+test_hard,gpt-oss-120b,b event time wrong,0,0,0
+test_hard,gpt-oss-120b,"c status, no event time",205,32,173
+test_hard,gpt-oss-120b,d variable missed,3,1,2
+test_hard,gpt-oss-120b,e other,0,0,0
+test_hard,muse-glimmer-1.5-30b,a event time correct,41,41,0
+test_hard,muse-glimmer-1.5-30b,b event time wrong,0,0,0
+test_hard,muse-glimmer-1.5-30b,"c status, no event time",192,32,160
+test_hard,muse-glimmer-1.5-30b,d variable missed,0,0,0
+test_hard,muse-glimmer-1.5-30b,e other,0,0,0
+test_hard,qwen4-35b-a3b,a event time correct,89,85,4
+test_hard,qwen4-35b-a3b,b event time wrong,0,0,0
+test_hard,qwen4-35b-a3b,"c status, no event time",142,28,114
+test_hard,qwen4-35b-a3b,d variable missed,2,2,0
+test_hard,qwen4-35b-a3b,e other,0,0,0
+test_hard,qwen4-35b-a3b-none,a event time correct,19,18,1
+test_hard,qwen4-35b-a3b-none,b event time wrong,2,2,0
+test_hard,qwen4-35b-a3b-none,"c status, no event time",201,30,171
+test_hard,qwen4-35b-a3b-none,d variable missed,10,10,0
+test_hard,qwen4-35b-a3b-none,e other,1,0,1
+test_stress,gemma-4-31b,a event time correct,0,0,0
+test_stress,gemma-4-31b,b event time wrong,0,0,0
+test_stress,gemma-4-31b,"c status, no event time",65,0,65
+test_stress,gemma-4-31b,d variable missed,0,0,0
+test_stress,gemma-4-31b,e other,0,0,0
+test_stress,gpt-oss-120b,a event time correct,18,18,0
+test_stress,gpt-oss-120b,b event time wrong,0,0,0
+test_stress,gpt-oss-120b,"c status, no event time",47,0,47
+test_stress,gpt-oss-120b,d variable missed,0,0,0
+test_stress,gpt-oss-120b,e other,0,0,0
+test_stress,muse-glimmer-1.5-30b,a event time correct,52,52,0
+test_stress,muse-glimmer-1.5-30b,b event time wrong,0,0,0
+test_stress,muse-glimmer-1.5-30b,"c status, no event time",13,0,13
+test_stress,muse-glimmer-1.5-30b,d variable missed,0,0,0
+test_stress,muse-glimmer-1.5-30b,e other,0,0,0
+test_stress,qwen4-35b-a3b,a event time correct,41,39,2
+test_stress,qwen4-35b-a3b,b event time wrong,0,0,0
+test_stress,qwen4-35b-a3b,"c status, no event time",24,0,24
+test_stress,qwen4-35b-a3b,d variable missed,0,0,0
+test_stress,qwen4-35b-a3b,e other,0,0,0
+test_stress,qwen4-35b-a3b-none,a event time correct,2,2,0
+test_stress,qwen4-35b-a3b-none,b event time wrong,0,0,0
+test_stress,qwen4-35b-a3b-none,"c status, no event time",63,0,63
+test_stress,qwen4-35b-a3b-none,d variable missed,0,0,0
+test_stress,qwen4-35b-a3b-none,e other,0,0,0

@@ -1,0 +1,19 @@
+# REVISION R1 Round 2 — post hoc analysis of archived outputs (descriptive)
+split,rule,cases,multi_valued,noncontig_int,noncontig_attainable,band_change_int,band_change_attainable
+test,CHA2DS2-VASc,420,90,6,6,,
+test,CURB-65,480,162,17,17,5,5
+test,McIsaac (modified Centor),480,163,18,18,0,0
+test,PERC,480,197,16,16,0,0
+test,SOFA,420,174,89,89,,
+test,Wells PE,480,238,232,232,3,3
+test_hard,CHA2DS2-VASc,420,92,10,10,,
+test_hard,CURB-65,480,170,27,27,17,17
+test_hard,McIsaac (modified Centor),480,163,17,17,1,1
+test_hard,PERC,480,231,12,12,0,0
+test_hard,SOFA,420,178,93,93,,
+test_hard,Wells PE,480,226,225,222,1,1
+test_stress,CURB-65,160,60,18,18,9,9
+test_stress,McIsaac (modified Centor),160,60,23,23,1,1
+test_stress,PERC,160,70,13,13,0,0
+test_stress,SOFA,140,60,26,26,,
+test_stress,Wells PE,160,85,82,82,1,1
